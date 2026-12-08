@@ -1,0 +1,242 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% ---- helper macros -------------------------------------------------------
+\newcommand{\fillin}[1]{{\color{red}[#1]}}   % RED = fill in from YOUR results, then delete the colour
+\newcommand{\fig}[3]{\IfFileExists{#1}{\includegraphics[width=#2]{#1}}{\fbox{\parbox{#2}{\centering\footnotesize Missing: #3}}}}
+\newcommand{\tab}[1]{\IfFileExists{#1}{\input{#1}}{\fbox{\footnotesize Run run\_experiments.py to create #1}}}
+\lstset{basicstyle=\ttfamily\scriptsize,frame=single,breaklines=true,columns=fullflexible,
+        keywordstyle=\color{blue!70!black},commentstyle=\color{gray},language=Python,xleftmargin=2pt,xrightmargin=2pt}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em T\kern-.1667em\lower.7ex\hbox{E}\kern-.125em X}}
+
+\begin{document}
+
+\title{Hybrid Retrieval for Faithful Question Answering:\\
+A Controlled Study of Retrieval-Augmented Generation Pipelines on SQuAD}
+
+\author{\IEEEauthorblockN{Your Full Name}
+\IEEEauthorblockA{\textit{MS Data Science \& Computer Science, SZABIST Islamabad}\\
+Reg.\ No.: YOUR-REG-NO \quad Email: your.email@szabist-isb.edu.pk\\
+NLP Assignment 02, submitted to Dr.\ Asif Mehmood, 09 December 2026}}
+
+\maketitle
+
+\begin{abstract}
+Retrieval-Augmented Generation (RAG) grounds a language model in external evidence to reduce hallucination, but its quality is bounded by the retriever and by whether the generator actually uses the evidence. This report implements and evaluates a compact, fully reproducible RAG question-answering system on SQuAD~v1.1. Four retrievers (TF-IDF, BM25, dense Sentence-BERT, and a hybrid that fuses BM25 and SBERT with Reciprocal Rank Fusion) are compared under one frozen generator (Flan-T5-base) and against a closed-book baseline. Beyond Exact Match and F1, we measure Recall@$k$, MRR, a lexical faithfulness score and a hallucination rate, and we classify every error as a retrieval failure, hallucination or reader error. A Streamlit application exposes the pipeline together with an evidence-based grounding check. On a 210-question test split, hybrid retrieval gave the best results, with 91.4\% Recall@3 and an F1 of 79.7\% against 8.9\% for closed-book generation, while sparse BM25 clearly outperformed the dense retriever on this dataset.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Retrieval-augmented generation, question answering, hybrid retrieval, hallucination, faithfulness, BM25, Sentence-BERT.
+\end{IEEEkeywords}
+
+% =========================================================================
+\section{Introduction}
+Large language models store knowledge in their parameters, which makes it hard to update, to attribute to a source, and to keep free of fabricated statements~\cite{ji2023hallucination}. Retrieval-Augmented Generation (RAG) addresses this by conditioning generation on passages retrieved from an external corpus~\cite{lewis2020rag}. RAG is now the standard architecture for domain question answering, customer-support assistants and enterprise search~\cite{gao2023ragsurvey}.
+
+\textbf{Problem statement.} In a RAG pipeline, a wrong answer can originate in three different places: the retriever misses the evidence, the generator ignores or misreads the evidence, or the generator invents content not supported by it. Practitioners need to know which retriever to choose and where the remaining errors come from, especially when compute is limited and large judge models are unavailable.
+
+\textbf{Objectives.} (O1) Build a RAG question-answering pipeline with interchangeable retrievers; (O2) compare sparse, dense and hybrid retrieval under an identical generator; (O3) quantify factual accuracy and hallucination with retrieval- and answer-level metrics; (O4) analyse errors; (O5) deploy the system as an interactive application.
+
+\textbf{Expected contribution.} A controlled, low-compute and reproducible comparison with an error taxonomy that separates retrieval failure, hallucination and reader error, plus a lightweight grounding check that can run inside the user-facing application.
+
+% =========================================================================
+\section{Related Work and Research Gap}
+\textbf{Base paper.} Lewis et al.~\cite{lewis2020rag} introduced RAG, combining a DPR-style dense retriever with a BART generator and marginalising over retrieved documents. It is the foundational work for this assignment, and its retrieve-then-generate design is the architecture implemented here.
+
+\textbf{Related studies.} Dense Passage Retrieval~\cite{karpukhin2020dpr} showed that learned dense retrievers outperform BM25 on open-domain QA, yet BM25 remains competitive on entity-centric questions. REALM~\cite{guu2020realm} pre-trains the retriever jointly with the language model. Fusion-in-Decoder~\cite{izacard2021fid} reads many passages independently in the encoder and fuses them in the decoder, and Atlas~\cite{izacard2022atlas} shows few-shot gains from jointly trained retrieval-augmented models. Liu et al.~\cite{liu2024lost} found that models use evidence in the middle of long contexts poorly, which motivates small, high-precision context sets. Self-RAG~\cite{asai2023selfrag} and Corrective RAG~\cite{yan2024crag} add reflection and evaluator components to decide when and what to trust. RAGAS~\cite{es2024ragas} proposes reference-free evaluation of RAG, and the survey of Gao et al.~\cite{gao2023ragsurvey} organises the field into naive, advanced and modular RAG.
+
+\textbf{Research gap.} Relative to the base paper and the follow-up studies we identify four gaps: (G1) the base RAG relies on a \emph{single} dense retriever although sparse and dense signals are complementary; (G2) it has no explicit mechanism to verify that a generated answer is supported by the retrieved passages, and the remedies in~\cite{asai2023selfrag,yan2024crag} require additional training or evaluators; (G3) end-task scores (EM/F1) hide \emph{where} errors originate, and reference-free metrics~\cite{es2024ragas} often rely on large LLM judges; (G4) controlled comparisons of retrieval strategies under a frozen small generator are rarely reported in a form that can be reproduced on commodity hardware. This work addresses G1--G4 at small scale with a hybrid retriever, a lexical groundedness check, an explicit error taxonomy and open code. \emph{Hypothesis H1:} hybrid retrieval achieves higher Recall@$k$ and answer F1 than either single retriever; we additionally examine whether it lowers the hallucination rate of the downstream generator.
+
+% =========================================================================
+\section{Methodology}
+\subsection{System Architecture and Workflow}
+Fig.~\ref{fig:arch} shows the pipeline. An offline stage normalises and indexes the corpus; the online stage retrieves the top-$k$ passages for a question, builds a prompt, generates an answer with Flan-T5 and verifies it against the evidence.
+
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[node distance=5mm and 6mm, font=\scriptsize,
+  box/.style={draw,rounded corners,align=center,minimum height=8mm,minimum width=17mm,fill=blue!6},
+  ret/.style={draw,rounded corners,align=center,minimum height=6mm,minimum width=19mm,fill=orange!15},
+  outn/.style={draw,rounded corners,align=center,minimum height=8mm,minimum width=17mm,fill=green!10},
+  arr/.style={-{Stealth[length=2mm]},thick}]
+\node[box] (corp) {SQuAD v1.1\\paragraphs (corpus)};
+\node[box,right=of corp] (pre) {Normalise\\+ tokenise\\+ stop-words\\+ stemming};
+\node[ret,right=12mm of pre,yshift=9mm] (tf) {TF-IDF index};
+\node[ret,below=2mm of tf] (bm) {BM25 index};
+\node[ret,below=2mm of bm] (de) {SBERT embeddings};
+\node[box,right=12mm of bm] (rrf) {Hybrid\\RRF fusion\\(weight $w$ tuned on dev)};
+\node[box,right=of rrf] (topk) {Top-$k$\\passages};
+\node[box,right=of topk] (prm) {Prompt\\builder};
+\node[box,right=of prm] (gen) {Flan-T5-base\\generator};
+\node[outn,right=of gen] (chk) {Grounding\\check};
+\node[outn,right=of chk] (ui) {Answer +\\evidence\\(Streamlit)};
+\node[box,above=8mm of rrf] (q) {User question};
+\draw[arr] (corp)--(pre); \draw[arr] (pre.east)--++(4mm,0)|-(tf.west); \draw[arr] (pre.east)--++(4mm,0)|-(bm.west); \draw[arr] (pre.east)--++(4mm,0)|-(de.west);
+\draw[arr] (tf.east)--++(4mm,0)|-(rrf.west); \draw[arr] (bm.east)--(rrf.west); \draw[arr] (de.east)--++(4mm,0)|-(rrf.west);
+\draw[arr] (q)--(rrf); \draw[arr] (rrf)--(topk); \draw[arr] (topk)--(prm); \draw[arr] (prm)--(gen); \draw[arr] (gen)--(chk); \draw[arr] (chk)--(ui);
+\end{tikzpicture}}
+\caption{End-to-end RAG workflow. Each retriever can be used alone or fused; the closed-book baseline skips retrieval and the prompt contains only the question.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Dataset Collection and Description}
+We use SQuAD~v1.1~\cite{rajpurkar2016squad}, an English reading-comprehension dataset built from Wikipedia. The \emph{validation} split (10,570 questions over about 2,067 unique paragraphs) is used because its labels are public. All unique paragraphs form the retrieval corpus, so every question faces about two thousand realistic distractor passages. A random sample of $N=300$ questions is drawn (seed 42) and divided into a \textbf{dev} subset (30\%) used only to tune the hybrid weight, and a \textbf{test} subset (70\%) used for all reported numbers. SQuAD is extractive QA, so there are no class labels; the relevant ground truth is the answer span(s) and the gold paragraph of each question. In our run the corpus contains 2,067 passages, the dev subset 90 questions and the test subset 210 questions.
+
+\subsection{Text Preprocessing and Normalisation}
+Passages are cleaned of typographic quotes and redundant whitespace. For the sparse retrievers we additionally lower-case, tokenise with a regular expression, remove English stop words and apply Porter stemming, which collapses morphological variants and reduces vocabulary size. Dense retrieval and generation use raw (cleaned) text, because transformers rely on function words and word order. Answers are normalised with the official SQuAD routine (lower-casing, removing punctuation and articles) before scoring.
+
+\subsection{Tokenisation and Feature Extraction}
+TF-IDF uses sub-linear term frequency and cosine similarity. BM25~\cite{robertson2009bm25} uses $k_1{=}1.5$ and $b{=}0.75$:
+\begin{equation}
+\mathrm{BM25}(q,d)=\sum_{t\in q}\mathrm{IDF}(t)\frac{f(t,d)(k_1+1)}{f(t,d)+k_1\left(1-b+b\frac{|d|}{\mathrm{avgdl}}\right)}.
+\end{equation}
+Dense retrieval encodes questions and passages with the SBERT model \texttt{all-MiniLM-L6-v2}~\cite{reimers2019sbert,wang2020minilm} into normalised 384-d vectors and ranks by inner product. The generator uses the SentencePiece tokenizer of Flan-T5.
+
+\subsection{Model Selection and Architecture}
+\textbf{Retrievers:} TF-IDF, BM25, Dense (SBERT) and Hybrid. The hybrid fuses the BM25 and dense rankings by Reciprocal Rank Fusion~\cite{cormack2009rrf}:
+\begin{equation}
+s_{\mathrm{hyb}}(d)=\frac{w}{c+r_{\mathrm{BM25}}(d)}+\frac{1-w}{c+r_{\mathrm{dense}}(d)},\quad c=60,
+\end{equation}
+where $r(\cdot)$ is the rank of $d$ and $w\in\{0.2,0.35,0.5,0.65,0.8\}$ is selected on the dev split by Recall@$k$ (ties broken by MRR). RRF is score-scale independent, so no normalisation of BM25 and cosine scores is required.
+\textbf{Generator:} Flan-T5-base~\cite{chung2022flan,wolf2020transformers} (250M parameters, instruction-tuned encoder--decoder), frozen in every experiment, so that differences are caused by retrieval alone. The prompt tells the model to answer with a span from the context and to reply ``unanswerable'' otherwise. The top-$k$ passages ($k{=}3$) are concatenated after the question.
+
+\subsection{Training and Experimental Configuration}
+No model is fine-tuned: retrieval-augmented generation here is a zero-shot, inference-time pipeline, and the dev split is used for hyper-parameter selection (hybrid weight $w$). Decoding uses beam search with 2 beams, at most 32 new tokens and 768 input tokens. All random operations use seed 42.
+
+\subsection{Evaluation Metrics and Testing Procedure}
+\textbf{Retrieval:} Recall@$k$ (gold paragraph within top-$k$), Precision@$k$ (= Recall@$k/k$, since each question has one gold paragraph) and MRR. \textbf{Answer quality:} Exact Match (EM) and token-level F1 against all reference answers~\cite{rajpurkar2016squad}, with 95\% bootstrap confidence intervals (1,000 resamples). \textbf{Faithfulness:} the mean fraction of the answer's content tokens that appear in the retrieved context (lexical groundedness). \textbf{Hallucination rate:} the share of questions where the answer is wrong (F1\,$<$\,0.5), is not an abstention, and is not fully supported by the retrieved context. For closed-book generation the context is empty, so every wrong answer counts as unsupported. \textbf{Error taxonomy:} every non-correct answer is assigned to \emph{abstained}, \emph{retrieval failure} (gold paragraph not in top-$k$), \emph{hallucination} (gold retrieved but answer unsupported) or \emph{reader error} (answer supported by context but wrong).
+
+\subsection{Comparative Experimental Setup}
+Five systems are compared on the same test questions: closed-book, and RAG with BM25, Dense and Hybrid retrieval (TF-IDF is evaluated at the retrieval level). The generator, prompt, $k$ and decoding settings are identical, so retrieval is the only variable.
+
+\subsection{Application Development}
+A Streamlit application (Fig.~\ref{fig:app}) lets a user choose a retriever, $k$ and a knowledge source (the SQuAD corpus or an uploaded text file chunked into 120-word windows with 30-word overlap). It displays the answer, the retrieved passages with scores, and a green/red grounding indicator computed by the same faithfulness function used in the evaluation.
+
+% =========================================================================
+\section{Implementation Details}
+\textbf{Environment.} Python 3.14 in a virtual environment on an Apple Silicon MacBook (CPU only, no GPU). \textbf{Libraries.} PyTorch, HuggingFace Transformers~\cite{wolf2020transformers}, Sentence-Transformers~\cite{reimers2019sbert}, scikit-learn~\cite{pedregosa2011sklearn}, NumPy/SciPy, Pandas, Matplotlib, NLTK (Porter stemmer) and Streamlit. \textbf{Data organisation.} The corpus is a list of unique paragraphs; each question stores its answers and the index of its gold paragraph. \textbf{Code} is organised into \texttt{rag\_core.py} (library), \texttt{run\_experiments.py} (experiments) and \texttt{app.py} (application). Table~\ref{tab:params} lists the main parameters, and the listing shows the BM25 index and RRF fusion.
+
+\begin{table}[t]
+\caption{Main configuration parameters.}\label{tab:params}\centering\small
+\begin{tabular}{ll}\toprule
+Parameter & Value\\\midrule
+Corpus & SQuAD v1.1 dev paragraphs\\
+Questions (dev / test) & 90 / 210\\
+BM25 & $k_1{=}1.5$, $b{=}0.75$\\
+Dense encoder & all-MiniLM-L6-v2 (384-d)\\
+RRF constant $c$ / weight $w$ & 60 / 0.8 (tuned on dev)\\
+Generator & Flan-T5-base, 2 beams\\
+Passages in prompt $k$ & 3\\
+Max input / output tokens & 768 / 32\\
+Seed & 42\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lstlisting}[caption={BM25 weights and RRF fusion (excerpt from rag\_core.py).},label={lst:code}]
+idf = np.log(1 + (n_docs - df + 0.5) / (df + 0.5))
+denom = coo.data + k1*(1 - b + b*dl[coo.row]/avgdl)
+w = idf[coo.col] * coo.data * (k1 + 1) / denom   # BM25
+
+def score_matrix(self, queries):                 # HybridRetriever
+    Ss, Sd = self.sparse.score_matrix(queries), self.dense.score_matrix(queries)
+    return self.weight/(self.c + _ranks(Ss)) + (1-self.weight)/(self.c + _ranks(Sd))
+\end{lstlisting}
+
+\begin{figure}[t]
+\centering
+\fig{screenshot_app.png}{0.95\columnwidth}{screenshot\_app.png (screenshot of the Streamlit app)}
+\caption{Screenshot of the developed RAG application showing the generated answer, the grounding indicator and the retrieved evidence.}
+\label{fig:app}
+\end{figure}
+
+% =========================================================================
+\section{Results and Evaluation}
+All numbers below are produced by \texttt{run\_experiments.py} on the held-out test split.
+
+\subsection{Retrieval Performance}
+\tab{table_retrieval.tex}
+
+\begin{figure}[t]
+\centering
+\fig{fig_retrieval_recall.png}{0.88\columnwidth}{fig\_retrieval\_recall.png}
+\caption{Recall@$k$ of the evaluated retrievers.}\label{fig:recall}
+\end{figure}
+
+Table~\ref{tab:retrieval} and Fig.~\ref{fig:recall} compare the retrievers. The hybrid retriever (tuned $w{=}0.8$) is best on every retrieval metric (R@1 78.6\%, R@3 91.4\%, R@5 94.3\%, MRR 85.3\%). BM25 is second (77.6\%, 89.0\%, 92.9\%, 84.1\%) and TF-IDF third. The dense SBERT retriever is clearly weakest, 14.3 points below BM25 in R@1 (63.3\% vs.\ 77.6\%). The gain of hybrid over BM25 is small (+1.0 points R@1, +2.4 points R@3), and with 210 test questions one point corresponds to only about two questions, so this gap should be read as modest rather than decisive. The tuned weight, which favours BM25, agrees with the dominance of lexical matching on SQuAD. Hybrid retrieval therefore supports H1 for retrieval accuracy. All retrievers answer in about a millisecond or less per query (Table~\ref{tab:retrieval}).
+
+\subsection{Answer Quality, Faithfulness and Hallucination}
+\tab{table_generation.tex}
+
+\begin{figure}[t]
+\centering
+\fig{fig_generation_scores.png}{0.9\columnwidth}{fig\_generation\_scores.png}
+\caption{EM, F1 and faithfulness for each system.}\label{fig:gen}
+\end{figure}
+
+Table~\ref{tab:generation} and Fig.~\ref{fig:gen} show that retrieval is essential: the closed-book generator reaches only 3.8\% EM and 8.9\% F1, whereas hybrid RAG reaches 72.4\% EM and 79.7\% F1. Typical closed-book failures are confidently wrong entities (the same name, ``John F.\ Kennedy'', is returned for four unrelated questions) and degenerate repetitions such as ``frogs, frogs, frogs, \dots''. Among the RAG systems, hybrid is best (F1 79.7\%), followed by BM25 (76.8\%) and dense (71.9\%). The F1 advantage of hybrid is 2.9 points over BM25 and 7.8 points over dense. The 95\% bootstrap intervals of hybrid (74.7--84.6) and BM25 (71.7--81.9) overlap strongly, and the interval of the dense system (66.8--77.1) overlaps both, so with 210 test questions the ordering among the three RAG systems is suggestive but not statistically established; only the gap to closed-book generation (6.0--12.2) is unambiguous. A paired test on the same questions would be more sensitive than comparing separate intervals. Hallucination, defined as a wrong answer not supported by the retrieved context, is 91.0\% for closed-book generation but only 1.9\% (BM25), 0.0\% (dense) and 1.4\% (hybrid) for RAG. These three values differ by only a few questions, and the 0.0\% of the dense system coincides with its highest abstention rate (10.5\% vs.\ 6.2\% for hybrid, Table~\ref{tab:errors}), so it reflects more refusals rather than better answers. We therefore do not claim that hybrid retrieval reduces hallucination relative to the single retrievers; the supported conclusion is that retrieval removes almost all unsupported answers compared with closed-book generation. The faithfulness score is 93.0\% for hybrid, 91.5\% for BM25 and 89.3\% for dense; these differences almost exactly mirror the abstention rates, because an abstention (``unanswerable'') is not found in the context and is counted as unsupported, so the score mainly penalises abstaining systems and non-abstained answers are almost always grounded. Exact Match is 7.3 points below F1 for hybrid RAG, which indicates that many errors are span-boundary mismatches rather than wrong content.
+
+\subsection{Error Analysis}
+\tab{table_errors.tex}
+
+\begin{figure}[t]
+\centering
+\fig{fig_outcome_matrix.png}{\columnwidth}{fig\_outcome\_matrix.png}
+\caption{Outcome matrices (gold paragraph retrieved vs.\ answer correct) per RAG system.}\label{fig:matrix}
+\end{figure}
+
+Fig.~\ref{fig:matrix} acts as the confusion matrix of the pipeline: cells in the top row show reader quality when the evidence was available, and the bottom row shows how often the answer is nevertheless correct without the gold paragraph. Table~\ref{tab:errors} gives the error taxonomy. For hybrid RAG, 81.4\% of the test questions are answered correctly. The remaining 18.6\% split into reader errors (8.1\%), abstentions (6.2\%), retrieval failures (2.9\%) and hallucinations (1.4\%), so the generator, not the retriever, is the largest source of errors once evidence is retrieved. Compared with BM25, hybrid retrieval lowers retrieval failures from 4.8\% to 2.9\% and abstentions from 7.1\% to 6.2\%; the dense system has the most retrieval failures (8.1\%) and abstentions (10.5\%). The gold paragraph is outside the top three for 18 test questions (8.6\%, i.e.\ 100 minus R@3). For hybrid RAG, 6 of these end in a wrong answer (the retrieval failures), 9 in an abstention and 3 are still answered correctly, which explains why the retrieval-failure share (2.9\%) is smaller than the miss rate. Inspection of the logged errors (results/error\_samples.csv) gives four typical patterns.
+\textbf{(1) Retrieval failure with a fluent but irrelevant answer.} For ``What does AFC stand for?'' (reference: American Football Conference) the gold paragraph is outside the top three and the model answers ``Super Bowl XLIX''. The answer is fully grounded (score 1.0) in the wrong passage, so the lexical check cannot detect this failure. Context-dependent questions such as ``How successful was the French revised efforts?'' are under-specified without their paragraph, which also hurts retrieval.
+\textbf{(2) Reader errors from over-long spans.} For ``Who was Warsz?'' the model returns ``a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood'', which contains the reference ``12th/13th-century nobleman'' but is penalised by EM and F1. Similarly, for the Genghis Khan question the answer ``executed every soldier that had taken arms against him at Samarkand'' extends the reference ``executed every soldier''. In another case (the Edison and Tesla prize question) the answer ``animosity toward each other'' is supported by the context but differs from the reference.
+\textbf{(3) Hallucinations are rare and partly artefacts.} Only 3 of the 210 answers are counted as hallucinations. One is a genuine error: for ``What famous musician starred in Stormy Monday?'' (reference: Sting) the model answers with unrelated names although the gold paragraph was retrieved. One is a long answer to the Luther--Ottoman question that is cut off by the 32-token output limit. The third is an artefact: for the T-cell question the model outputs ``V9/V2'' instead of the reference V$\gamma$9/V$\delta$2, because the Flan-T5 vocabulary has no Greek letters, and the same effect removes the letter \l{} from ``W\l adys\l aw''. Such answers are counted as wrong and unsupported although the model found the right information.
+\textbf{(4) Abstentions.} Of the 13 abstentions of the hybrid system, 9 occur when the gold paragraph is missing (e.g.\ the Rhine and the Apollo~1 questions), which is preferable to inventing an answer, and 4 occur although the gold paragraph was retrieved (e.g.\ the Luther--Saxony question).
+\textbf{(5) Strict matching and context-dependent questions.} Some counted errors are semantically acceptable: BM25 answers ``unsuccessful'' where the reference is ``failed'', the hybrid system answers ``Beijing'' where the reference is the historical name ``Khanbaliq'', and BM25 answers ``meritocracy'' for ``meritocratic'' and is therefore counted as a hallucination. Other questions cannot be answered without their source paragraph, for example ``Where did he live while he was looking good?'' or ``How did this effect the producer prices?''.
+
+% =========================================================================
+\section{Discussion}
+\textbf{Interpretation.} The results address the four gaps as follows. (G1) Fusing sparse and dense rankings gave the best retrieval, although the advantage over BM25 alone is small on SQuAD, where questions share many words with their paragraphs. (G2) The lexical grounding check flags unsupported answers cheaply, but because Flan-T5 mostly copies spans from the context, almost every RAG answer counts as grounded, so the check is better at separating closed-book from RAG than at separating retrievers, and because it counts abstentions as unsupported its differences between RAG systems mainly reflect abstention rates. (G3) The error taxonomy shows where answers fail. For hybrid RAG, R@3 is 91.4\% while F1 is 79.7\%, so a substantial part of the remaining loss occurs in the generator even when the gold paragraph is available. Reader errors (8.1\%) outnumber retrieval failures (2.9\%) and hallucinations (1.4\%), and a further 6.2\% of questions (13) end in abstention, 9 of which occur when the gold paragraph is missing from the top three. (G4) The full experiment ran on a laptop CPU with a 250M-parameter generator.
+\textbf{Strengths.} The study isolates retrieval as the single experimental variable, needs no fine-tuning, runs on a laptop CPU and produces an interpretable error breakdown.
+\textbf{Weaknesses and limitations.} (i) SQuAD questions were written while looking at the gold paragraph, which inflates lexical overlap and favours BM25; (ii) the corpus (about 2k paragraphs) is far smaller than web-scale corpora; (iii) lexical groundedness cannot detect paraphrased hallucinations or contradictions, and can accept a copied but irrelevant span, so an NLI-based verifier would be stronger; (iv) EM penalises correct but differently worded answers; (v) one generator and one dataset limit generality; (vi) the test split has only 210 questions, so small differences are not statistically conclusive; (vii) the Flan-T5 tokenizer cannot represent some non-Latin characters (e.g.\ Greek letters, \l{}), which turns correct answers into apparent errors and apparent hallucinations; (viii) some SQuAD questions are unanswerable without their source paragraph (e.g.\ ``Where did he live while he was looking good?''), which no open-domain retriever can resolve.
+\textbf{Challenges.} Prompt truncation for long contexts, answer-length mismatch between the generator and the SQuAD spans, and the need for a fair, shared retrieval budget.
+\textbf{Future work.} Cross-encoder re-ranking, NLI or LLM-judge faithfulness, multi-hop datasets such as HotpotQA, Urdu or multilingual corpora, and retriever fine-tuning.
+
+% =========================================================================
+\section{Conclusion}
+We implemented and evaluated a reproducible RAG question-answering system with TF-IDF, BM25, dense and hybrid retrieval under a frozen Flan-T5 generator, a grounding check and an interactive application. Retrieval raised F1 from 8.9\% (closed-book) to 79.7\% (hybrid RAG). Hybrid retrieval was best on all retrieval and answer metrics, and BM25 outperformed dense retrieval on SQuAD, while the differences in hallucination rate among the RAG systems were too small to be conclusive. The dominant remaining error is the generator reading the evidence incorrectly (8.1\% of questions), followed by abstention (6.2\%), while retrieval failures (2.9\%) and hallucinations (1.4\%) are small. The main contribution is a small, reproducible comparison with an error taxonomy and an application that shows the evidence behind each answer. The released code regenerates every table and figure.
+
+\section*{Acknowledgment}
+Datasets and models: SQuAD v1.1 (Stanford), Flan-T5 (Google), all-MiniLM-L6-v2 (Sentence-Transformers), HuggingFace \texttt{datasets} and \texttt{transformers}.
+
+% =========================================================================
+\begin{thebibliography}{00}
+\bibitem{lewis2020rag} P.~Lewis \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \textit{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~33, 2020, pp.~9459--9474.
+\bibitem{karpukhin2020dpr} V.~Karpukhin \textit{et al.}, ``Dense passage retrieval for open-domain question answering,'' in \textit{Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)}, 2020, pp.~6769--6781.
+\bibitem{guu2020realm} K.~Guu, K.~Lee, Z.~Tung, P.~Pasupat, and M.-W.~Chang, ``REALM: Retrieval-augmented language model pre-training,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, PMLR vol.~119, 2020, pp.~3929--3938.
+\bibitem{izacard2021fid} G.~Izacard and E.~Grave, ``Leveraging passage retrieval with generative models for open domain question answering,'' in \textit{Proc. Conf. Eur. Chapter Assoc. Comput. Linguistics (EACL)}, 2021, pp.~874--880.
+\bibitem{izacard2022atlas} G.~Izacard \textit{et al.}, ``Atlas: Few-shot learning with retrieval augmented language models,'' \textit{J. Mach. Learn. Res.}, vol.~24, no.~251, pp.~1--43, 2023.
+\bibitem{asai2023selfrag} A.~Asai, Z.~Wu, Y.~Wang, A.~Sil, and H.~Hajishirzi, ``Self-RAG: Learning to retrieve, generate, and critique through self-reflection,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2024.
+\bibitem{es2024ragas} S.~Es, J.~James, L.~Espinosa-Anke, and S.~Schockaert, ``RAGAS: Automated evaluation of retrieval augmented generation,'' in \textit{Proc. EACL Syst. Demonstrations}, 2024, pp.~150--158.
+\bibitem{liu2024lost} N.~F. Liu \textit{et al.}, ``Lost in the middle: How language models use long contexts,'' \textit{Trans. Assoc. Comput. Linguistics}, vol.~12, pp.~157--173, 2024.
+\bibitem{gao2023ragsurvey} Y.~Gao \textit{et al.}, ``Retrieval-augmented generation for large language models: A survey,'' \textit{arXiv:2312.10997}, 2023.
+\bibitem{yan2024crag} S.-Q. Yan, J.-C. Gu, Y.~Zhu, and Z.-H. Ling, ``Corrective retrieval augmented generation,'' \textit{arXiv:2401.15884}, 2024.
+\bibitem{ji2023hallucination} Z.~Ji \textit{et al.}, ``Survey of hallucination in natural language generation,'' \textit{ACM Comput. Surv.}, vol.~55, no.~12, Art.~248, 2023.
+\bibitem{rajpurkar2016squad} P.~Rajpurkar, J.~Zhang, K.~Lopyrev, and P.~Liang, ``SQuAD: 100,000+ questions for machine comprehension of text,'' in \textit{Proc. EMNLP}, 2016, pp.~2383--2392.
+\bibitem{robertson2009bm25} S.~Robertson and H.~Zaragoza, ``The probabilistic relevance framework: BM25 and beyond,'' \textit{Found. Trends Inf. Retr.}, vol.~3, no.~4, pp.~333--389, 2009.
+\bibitem{reimers2019sbert} N.~Reimers and I.~Gurevych, ``Sentence-BERT: Sentence embeddings using Siamese BERT-networks,'' in \textit{Proc. EMNLP-IJCNLP}, 2019, pp.~3982--3992.
+\bibitem{wang2020minilm} W.~Wang \textit{et al.}, ``MiniLM: Deep self-attention distillation for task-agnostic compression of pre-trained transformers,'' in \textit{Proc. NeurIPS}, vol.~33, 2020, pp.~5776--5788.
+\bibitem{cormack2009rrf} G.~V. Cormack, C.~L.~A. Clarke, and S.~Buettcher, ``Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,'' in \textit{Proc. ACM SIGIR}, 2009, pp.~758--759.
+\bibitem{chung2022flan} H.~W. Chung \textit{et al.}, ``Scaling instruction-finetuned language models,'' \textit{J. Mach. Learn. Res.}, vol.~25, no.~70, pp.~1--53, 2024.
+\bibitem{wolf2020transformers} T.~Wolf \textit{et al.}, ``Transformers: State-of-the-art natural language processing,'' in \textit{Proc. EMNLP Syst. Demonstrations}, 2020, pp.~38--45.
+\bibitem{pedregosa2011sklearn} F.~Pedregosa \textit{et al.}, ``Scikit-learn: Machine learning in Python,'' \textit{J. Mach. Learn. Res.}, vol.~12, pp.~2825--2830, 2011.
+\end{thebibliography}
+\end{document}

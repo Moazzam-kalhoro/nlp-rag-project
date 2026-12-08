@@ -1,0 +1,841 @@
+system,qid,question,gold,prediction,EM,F1,groundedness,gold_in_topk,category
+closed_book,57295b5b1d04691400779316,Why aren't some forms of Hæmatococcus pluvialis green?,accessory pigments that override the chlorophylls' green colors|accessory pigments,it is a fungus,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729f06f1d04691400779674,Natural killer cells recognize cells that should be targeted by a condition known as what?,missing self,adenocarcinoma,0.0,0.0,0.0,False,closed_book_error
+closed_book,57340549d058e614000b67de,How successful was the French revised efforts?,"The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France|failed|invasion failed|The invasion failed both militarily and politically",successful,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729a26d6aef05140015505a,What happens to the norm when a number is multiplied by p?,norm gets smaller|gets smaller,the number increases,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725ff8238643c19005acf4a,Where is the Santa Fe Railroad Depot located?,Downtown Fresno,"Santa Fe, Colorado",0.0,0.0,0.0,False,closed_book_error
+closed_book,5728455bff5b5019007da079,How much dust is blown out of the Sahara each year?,182 million tons,a million tons,0.0,0.8,0.0,False,correct
+closed_book,57266ab3dd62a815002e8435,Who was Cromwell's allies?,the Scots,the British Empire,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726d993f1498d1400e8ed16,Which Ancient Roman monument is replicated in full-scale in the Cast Courts?,Trajan's Column|sculpture wing,sphinx,0.0,0.0,0.0,False,closed_book_error
+closed_book,57332442d058e614000b5722,Who was Warsz?,12th/13th-century nobleman|shortened form of the masculine name of Slavic origin Warcisław|nobleman,a Polish-born painter,0.0,0.0,0.0,False,closed_book_error
+closed_book,56bea9923aeaaa14008c91ba,What does AFC stand for?,American Football Conference,AFC,0.0,0.0,0.0,False,closed_book_error
+closed_book,572ff4ca04bcaa1900d76f25,Where does two thirds of the Rhine flow outside of Germany?,Waal|through the Waal,the Rhine-Westphalia region,0.0,0.0,0.0,False,closed_book_error
+closed_book,56de4c324396321400ee27ac,What is Norman art's most well known piece?,Bayeux Tapestry|the Bayeux Tapestry,a syllable,0.0,0.0,0.0,False,closed_book_error
+closed_book,56de15dbcffd8e1900b4b5ca,To where did Ethelred flee?,Normandy,Saxony-Anhalt,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729de24af94a219006aa68c,What motivation is opportunity-based entrepreneurship driven by?,"achievement-oriented|achievement-oriented motivations (""pull"")|achievement-oriented motivations",to succeed,0.0,0.0,0.0,False,closed_book_error
+closed_book,5706155352bb891400689896,What is rugby rapidly becoming with high schools?,an official school sport|an official school|official school sport,a sport,0.0,0.5,0.0,False,correct
+closed_book,56d98a59dc89441400fdb52b,Who did the Panthers beat to become the NFC champs?,Arizona Cardinals|the Arizona Cardinals,Atlanta Falcons,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f8b2499b226e1400dd0e3b,What did Luther speak out about in Saxony?,the Jews|Jews,Saxony's independence,0.0,0.0,0.0,False,closed_book_error
+closed_book,57112686b654c5140001fbd7,What types of engines are steam engines?,external combustion|external combustion engines,steam powered,0.0,0.0,0.0,False,closed_book_error
+closed_book,57277585708984140094de2d,Which network regained the ratings lead in America in 1984?,NBC,NBC,1.0,1.0,0.0,False,correct
+closed_book,5725edfe38643c19005acea1,The west side of Fresno is the center of which ethnic community?,African-American,San Francisco Bay Area,0.0,0.0,0.0,False,closed_book_error
+closed_book,5737898f1c45671900574496,What planet did astrophysisist predict to explain the problems with Mercury?,Vulcan,uranus,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f8ce779b226e1400dd103f,When is Luther commemorated by the Church of England?,31 October,1 January 1789,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725dd1689a1e219009abfe3,What was found to be at fault for the fire in the cabin on Apollo 1 regarding the CM design?,"deficiencies|workmanship and quality control|deficiencies existed in Command Module design, workmanship and quality control|""deficiencies existed in Command Module design, workmanship and quality control.""",a faulty CM design,0.0,0.154,0.0,False,closed_book_error
+closed_book,5728fb002ca10214002dab6e,The flushing action of what expels pathogens from the eyes?,tears,ocular fluid,0.0,0.0,0.0,False,closed_book_error
+closed_book,5737821cc3c5551400e51f1a,In what century was quantum mechanics made? ,20th|the 20th century,19th century,0.0,0.5,0.0,False,correct
+closed_book,571090abb654c5140001f996,What house was the site of a weaving school in Canterbury?,The Weavers,St Mary's Church,0.0,0.0,0.0,False,closed_book_error
+closed_book,57264cac708984140094c1b7,How was scarcity managed in many countries?,rationing,by monopolies,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725c071271a42140099d12a,How long ago was it when the water broke through the Purus Arch?,Within the last 5–10 million years|last 5–10 million years,1200 years ago,0.0,0.286,0.0,False,closed_book_error
+closed_book,57283db6ff5b5019007d9fbd,Who helped develop the first man-made self-sustaining nuclear reaction?,Chicago's physics department,John F. Kennedy,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e1097dcd28a01900c67491,What was the rumored reason Edison and Tesla were not awarded the prize?,Tesla and/or Edison had refused the prize,they were unable to complete their work,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f8989f9e9bad19000a01a5,How did Luther view the Ottoman Turks?,as a scourge|scourge|argued against resisting,as a threat to the German Empire,0.0,0.286,0.0,False,closed_book_error
+closed_book,5730005db2c2fd1400568707,Where did Maududi's books place Islam?,in a modern context|a modern context|modern context,in the middle of the world,0.0,0.286,0.0,False,closed_book_error
+closed_book,56e1c7e2cd28a01900c67b74,What is the foundation for separation results within complexity classes?,time and space hierarchy theorems|The time and space hierarchy theorems,complexity theory,0.0,0.0,0.0,False,closed_book_error
+closed_book,5711623e50c2381900b54abc,"In an adjustable spring-loaded valve, what needs to be broken to allow an operator to tamper with it?",seal|a seal,sleeve,0.0,0.0,0.0,False,closed_book_error
+closed_book,57263cfcec44d21400f3dc90,This type of system is known as ,a plug-n-play system|plug-n-play,a computer,0.0,0.0,0.0,False,closed_book_error
+closed_book,57273d8bf1498d1400e8f500,Infrastructure is often called what?,"heavy/highway, heavy civil or heavy engineering",infrastructure,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e127bccd28a01900c6765f,How many other important people sent letters?,more than 70,ten,0.0,0.0,1.0,False,closed_book_error
+closed_book,56e0d6367aa994140058e773,How much did Tesla say Edison offered him to redesign his motor and generators?,fifty thousand dollars,$1 million,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729645b3f37b31900478321,What do apicoplasts synthesize?,"fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters",ATP,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e76de800c9c71400d77125,What is tertiary education?,universities and/or TAFE colleges,Secondary education,0.0,0.0,0.0,False,closed_book_error
+closed_book,572fff45947a6a140053cf29,"What covered Scandinavia, the Baltics, Scotland, and the Alps in the last Ice Age?",ice-sheets,ice age,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725e44238643c19005ace36,Which lunar probe was near the Apollo 12 crew's landing site?,Surveyor 3,ISS,0.0,0.0,0.0,False,closed_book_error
+closed_book,572883153acd2414000dfa71,Who were the Semuren?,allied groups from Central Asia and the western end of the empire|various allied groups from Central Asia and the western end of the empire|various allied groups,a group of savage savages who fought in the savage wars of the 19th century,0.0,0.091,0.0,False,closed_book_error
+closed_book,5726c61ff1498d1400e8eae3,How did Genghis Khan observed the surrender terms after Samarkand fell?,reneged|executed every soldier,he resigned his throne to the emperor.,0.0,0.0,0.0,False,closed_book_error
+closed_book,572810ec2ca10214002d9d07,"Soon after gaining Florida, what did the English do?",constructed the King's Road,retreated to Florida,0.0,0.0,0.0,False,closed_book_error
+closed_book,570d4606b3d812140066d61d,To where is most of the abalone and lobster caught in Victorian waters shipped?,Asia,Australia and New Zealand,0.0,0.0,0.0,False,closed_book_error
+closed_book,571095a8a58dae1900cd6a7a,By what document did the Huguenots confess their faith to the Portuguese in Brazil?,the Guanabara Confession of Faith|Guanabara Confession of Faith,Declaration of Conscience,0.0,0.286,0.0,False,closed_book_error
+closed_book,5711658e50c2381900b54ad8,"Other than warships, what ships typically required high speeds?",ocean liners,submarines,0.0,0.0,0.0,False,closed_book_error
+closed_book,57332f81d058e614000b5776,What campaign did the Communist regime initiate after WWII?,"""Bricks for Warsaw""|Bricks for Warsaw",repression of communists,0.0,0.0,0.0,False,closed_book_error
+closed_book,572980f9af94a219006aa4d4,What is the name of one type of prime where p+1 or p-1 takes a certain shape?,primorial primes|Fermat|Sophie Germain,polynomial,0.0,0.0,0.0,False,closed_book_error
+closed_book,572978f91d046914007794d3,What is the name of the Egyptian papyrus that suggests that they may have had knowledge of prime numbers?,the Rhind papyrus|Rhind|Egyptian fraction|Rhind papyrus,neo-neo-neo-neo-neo-neo-neo-neo,0.0,0.0,0.0,False,closed_book_error
+closed_book,5737534ec3c5551400e51eab,"When forces are from the presence of differnet objects, what law gives symmetry?",Newton's Third|Newton's Third Law,the law of symmetry,0.0,0.333,0.0,False,closed_book_error
+closed_book,572646655951b619008f6ec3,Ctenophores are less complex than what other group?,bilaterians,electrons,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727311d5951b619008f86ac,Where did Jochi remain after Genghis Khan sent for his sons in the spring of 1223?,Khorasan,Xi'an,0.0,0.0,0.0,False,closed_book_error
+closed_book,572a07a86aef0514001551d5,Where are health and social problems most common?,among states in the US with larger income inequalities|countries with bigger income inequalities,in the United States,0.0,0.364,0.0,False,closed_book_error
+closed_book,57273eecf1498d1400e8f51e,To which trading route did Genghis Khan bring a stable political climate?,the Silk Road|Silk Road,Xinjiang,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727e9523acd2414000def95,What philosophy of thought  addresses wealth inequality?,Neoclassical economics,Marxism,0.0,0.0,0.0,False,closed_book_error
+closed_book,573786b51c4567190057448d,How might gravity effects be observed differently according to Newton?,at larger distances.|at larger distances,"if the mass of the object is greater than the mass of the object, then the mass of the object is greater than the mass of the object.",0.0,0.0,0.0,False,closed_book_error
+closed_book,56e11c24e3433e1400422c1b,Where did he live while he was looking good?,New York City,New York City,1.0,1.0,0.0,False,correct
+closed_book,57266193dd62a815002e832d,In the layered model of the Earth there are seismic discontinuities in which layer? ,the mantle|mantle,the crust,0.0,0.0,0.0,False,closed_book_error
+closed_book,5733647e4776f419006609b2,What monument is in memory of the largest insurrection of WWII?,Warsaw Uprising Monument,The Monument to the Insurrection of World War II,0.0,0.2,0.0,False,closed_book_error
+closed_book,5730b7ce069b5314008322c6,What caused the US public to condemn the occupation of the philippines?,a war erupted|war,a military coup,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e10d2dcd28a01900c674da,What did he hope to locate underground?,mineral deposits,a sand castle,0.0,0.0,0.0,False,closed_book_error
+closed_book,572687e1dd62a815002e8854,What's the name of Newcastle's speedway team?,Newcastle Diamonds,Newcastle United Football Club,0.0,0.333,0.0,False,closed_book_error
+closed_book,56d703d10d65d214001982d8,How many years had Thomas Davis played in the league when he broke his arm during the NFC Championship game?,11,seven years,0.0,0.0,0.0,False,closed_book_error
+closed_book,57294209af94a219006aa204,What reconstructions supported the 1999 paper's information?,"Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000|Jones et al. and Briffa reconstructions|temperatures increased on the basis of documentary evidence of Medieval vineyards in England",the reconstructions of a sand castle in the Alps and a sand castle in the Alps,0.0,0.235,0.0,False,closed_book_error
+closed_book,56f8cc399e9bad19000a0515,In contrast how were Catholic saints portrayed?,frail Catholic saints|frail,sacrificial,0.0,0.0,0.0,False,closed_book_error
+closed_book,56bf48cc3aeaaa14008c95af,What color were the Bronco's uniforms in Super Bowl 50?,white|matching white jerseys,black,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e1ded7cd28a01900c67bd6,What is an example of an NP-intermediate problem not known to exist in P or NP-complete? ,"graph isomorphism problem|the discrete logarithm problem|graph isomorphism problem, the discrete logarithm problem and the integer factorization problem",a systolic problem,0.0,0.4,0.0,False,closed_book_error
+closed_book,5726c9b0dd62a815002e904a,Who led the Kievian Rus' troops against Subutai's Mongol army?,Mstislav the Bold of Halych and Mstislav III of Kiev,Alexander the Great,0.0,0.0,0.0,False,closed_book_error
+closed_book,570602fa52bb8914006897a0,Cities that anchor the regions are often the hub for what kind of activity?,economic|economic activity,telecommunications,0.0,0.0,0.0,False,closed_book_error
+closed_book,572971af6aef051400154ede,What do chloroplasts use to fix carbon dioxide into sugar?,an enzyme called rubisco|enzyme called rubisco,chloroplasts,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e1e9dfe3433e1400423200,Who are commonly associated with the algorithm typically considered the most effective with respect to finite polynomial hierarchy and graph isomorphism?,Laszlo Babai and Eugene Luks|Babai and Eugene Luks,arithmetic operators,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727fc37ff5b5019007d9a18,What effect does trade with poorer countries have on the workers in richer countries?,reduced wages,they are less likely to be employed,0.0,0.0,0.0,False,closed_book_error
+closed_book,571a49de4faf5e1900b8a94a,Oxygen is released in cellular respiration by?,photosynthesis,cellular respiration,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726ce11f1498d1400e8ebc4,The National Art Library at the V&A is known by what other name?,Word and Image Department,The National Art Library,0.0,0.0,0.0,False,closed_book_error
+closed_book,5733dd4f4776f419006613ac,How did William Shirley feel about French advancement?,British colonists would not be safe as long as the French were present|British colonists would not be safe|forceful,he was not a fan of the French,0.0,0.222,0.0,False,closed_book_error
+closed_book,57296de03f37b3190047839b,What are more common in other plastids than chloroplasts?,Stromules,vascular fibrosis,0.0,0.0,0.0,False,closed_book_error
+closed_book,57337ea24776f41900660bd1,What was there a significant minority of in Warsaw?,Jewish,the population of Poland,0.0,0.0,0.0,False,closed_book_error
+closed_book,572953013f37b31900478250,What is the process of turning CO2 into organic molecules called?,the Calvin cycle|Calvin cycle,oxidation,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e1127bcd28a01900c67549,Where was Tesla's property sent?,Belgrade,to the United States,0.0,0.0,0.0,False,closed_book_error
+closed_book,56be53b8acb8001400a50314,Who was the NFL Commissioner in early 2012?,Roger Goodell|Goodell,Bill Belichick,0.0,0.0,0.0,False,closed_book_error
+closed_book,57106185b654c5140001f8de,What name was given to the plot to usurp power from the French House of Guise?,Amboise plot|Amboise|the Amboise plot,a coup d'état,0.0,0.0,0.0,False,closed_book_error
+closed_book,5728ebcb3acd2414000e01dd,What third type of plea uses creative words?,creative plea|no contest,poetry,0.0,0.0,0.0,False,closed_book_error
+closed_book,573028fa04bcaa1900d7728a,When did the Democratic Republic of Afghanistan collapse?,1992,1 December 1991,0.0,0.0,0.0,False,closed_book_error
+closed_book,573027d6a23a5019007fcea1,What did the NIF try to unify Islamist opposition against?,American attack on Iraq|the American attack on Iraq,terrorism,0.0,0.0,0.0,False,closed_book_error
+closed_book,571a484210f8ca1400304fc0,How many atoms combine to form dioxygen?,two atoms|two,two,1.0,1.0,1.0,False,correct
+closed_book,57261f9f271a42140099d4ab,Scholars stated that there was already an existing settlement between 2 parties prior to which date?,1973,1789,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729f06f1d04691400779675,Missing self desribes cells that only have small amounts of what cell-surface marker?,MHC I (major histocompatibility complex)|MHC I,chromosomes,0.0,0.0,0.0,False,closed_book_error
+closed_book,572ffabf04bcaa1900d76fa3,"What, rather than Islamism, requires explanation?",non-political Islam|quietist/non-political Islam,Islamism,0.0,0.0,0.0,False,closed_book_error
+closed_book,5705fc3a52bb89140068976d,How frequent is snow in the Southwest of the state?,very rare,yearly,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726c5a9f1498d1400e8eac7,What could justify restrictions on freedom of establishment?,"creditor protection, labour rights to participate in work, or the public interest in collecting taxes|Denmark's minimum capital law",a monopoly of power,0.0,0.0,0.0,False,closed_book_error
+closed_book,570d28bdb3d812140066d4a3,What political party is strongest in Melbourne's working class suburbs?,Australian Labor Party|Labor,Liberal Party,0.0,0.4,0.0,False,closed_book_error
+closed_book,57296e43af94a219006aa3e6,Where is the chloroplast peripheral reticulum less commonly found?,"in some C3 angiosperms, and even some gymnosperms|C3 angiosperms|C3 angiosperms, and even some gymnosperms",in the stroma,0.0,0.2,0.0,False,closed_book_error
+closed_book,57296a65af94a219006aa3c4,What makes DNA vulnerable to deamination?,when it is single stranded|replication forks form,chromosomes,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727aa413acd2414000de921,What individual is the school named after?,John Harvard,John F. Kennedy,0.0,0.4,0.0,False,closed_book_error
+closed_book,56d6f3500d65d21400198290,How many interceptions are the Panthers defense credited with in 2015?,24,three interceptions,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726bf325951b619008f7cfd,Approximately how many works of art are included in the Far Eastern collections?,"more than 70,000|70,000",over 1 million,0.0,0.0,0.0,False,closed_book_error
+closed_book,57376828c3c5551400e51eba,What physical quantities do not have direction?,denoted scalar quantities|scalar quantities,atoms,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e126dae3433e1400422c7e,How many types of science fiction have been impacted by Tesla?,several,four,0.0,0.0,1.0,False,closed_book_error
+closed_book,572885c44b864d1900164a7a,Where was the Central Secretariat based?,Khanbaliq,"Delhi, India",0.0,0.0,0.0,False,closed_book_error
+closed_book,57284e9fff5b5019007da153,The university's center in Beijing is located next to what school's campus?,Renmin University,Beijing Normal University,0.0,0.4,0.0,False,closed_book_error
+closed_book,571c879bdd7acb1400e4c0ef,What type of combustion does the slow reaction of triplet oxygen prevent?,spontaneous|spontaneous combustion,oxidation,0.0,0.0,0.0,False,closed_book_error
+closed_book,5733834ed058e614000b5c29,How many companies were listed on the WSE on August 2009?,374,63,0.0,0.0,0.0,False,closed_book_error
+closed_book,57275573708984140094dc47,"Since January 2012, all ABC programming has been presented in what format?",HD,digital format,0.0,0.0,0.0,False,closed_book_error
+closed_book,573166ede6313a140071cef4,What river runs through Warsaw?,Vistula River|Vistula,ód River,0.0,0.5,0.0,False,correct
+closed_book,57299021af94a219006aa50f,Which theorem states that every large even integer can be written as a prime summed with a semiprime?,Chen's theorem|Chen's,theorem of primes,0.0,0.4,0.0,False,closed_book_error
+closed_book,57283db6ff5b5019007d9fc0,In what year will the Barack Obama Presidential Center be finished?,2020,2020,1.0,1.0,0.0,False,correct
+closed_book,5729e2b76aef0514001550d0,How did the education during the high school education movement differ from the subsequent high school education?,designed to equip students with necessary skill sets to be able to perform at work,The education during the high school education movement was based on standardized tests.,0.0,0.0,0.0,False,closed_book_error
+closed_book,57274e6a5951b619008f87f4,"On December 22nd 2009, ABC reached an agreement with Apple to make ABC shows available on what service?",iTunes,Apple TV,0.0,0.0,0.0,False,closed_book_error
+closed_book,57337ddc4776f41900660bbc,What animals does the Vistula river's ecosystem include?,"otter, beaver and hundreds of bird species|otter, beaver and hundreds of bird species.","frogs, frogs, frogs, frogs, frogs, frogs, f",0.0,0.0,0.0,False,closed_book_error
+closed_book,57284456ff5b5019007da060,What was the name given to the undergraduate college's liberal-arts curriculum?,the Common Core|Common Core,The Liberal Arts,0.0,0.0,0.0,False,closed_book_error
+closed_book,572a06866aef0514001551c2,How many developed countries did British researchers use to gather statistics from?,23,seven,0.0,0.0,0.0,False,closed_book_error
+closed_book,5705f09e75f01819005e77a4,"Other than land laws, what else were the Californios dissatisfied with?",inequitable taxes,zoning regulations,0.0,0.0,0.0,False,closed_book_error
+closed_book,572976183f37b31900478431,What is an alternate way to make starch?,glucose monomers in the chloroplast can be linked together|glucose monomers|glucose monomers in the chloroplast,soaking it in a pot of water,0.0,0.2,0.0,False,closed_book_error
+closed_book,56f82b25a6d7ea1400e17458,What did Luther explain about acquiring God's grace?,"cannot be earned|All humans are sinners by nature, he explained, and God's grace (which cannot be earned) alone can make them just.",he was a christian,0.0,0.087,0.0,False,closed_book_error
+closed_book,56e10b6ee3433e1400422b25,"For what invention was U.S. Patent 1,655,114 granted?",VTOL aircraft|a biplane capable of taking off vertically,The invention of a device for detecting the presence of a metal object in a metal alloy,0.0,0.111,0.0,False,closed_book_error
+closed_book,571cd88ddd7acb1400e4c18d,What event would necessitate airline passengers to need a supplemental supply of oxygen? ,cabin depressurization|depressurization,a sudden heart attack,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e75e4500c9c71400d7702e,"What country has a problem with classroom discipline, even though scores on tests are high?",Japan,United States,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729f0db6aef051400155129,How many reptiles have been discovered in the Amazon region?,378,over 1 million,0.0,0.0,0.0,False,closed_book_error
+closed_book,57284142ff5b5019007da00a,Who donated property to the University of Chicago?,Marshall Field,John F. Kennedy,0.0,0.0,0.0,False,closed_book_error
+closed_book,571098f8a58dae1900cd6ab3,What style of lace is erroneously believed by some to have Huguenot influence?,'Bucks Point'|Bucks Point,lace lace,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726e313f1498d1400e8eeb6,What are some advantages of hospital pharmacies?,"Hospital pharmacies usually stock a larger range of medications, including more specialized medications|more specialized medications|stock a larger range of medications, including more specialized medications",Providing a safe environment for patients,0.0,0.0,0.0,False,closed_book_error
+closed_book,572a058aaf94a219006aa752,What is the active form of vitamin D known as?,calcitriol|steroid hormone calcitriol,Vitamin D,0.0,0.0,0.0,False,closed_book_error
+closed_book,57268731f1498d1400e8e2e6,What famous musician starred in Stormy Monday?,Sting,John Lennon,0.0,0.0,0.0,False,closed_book_error
+closed_book,5705eccb52bb8914006896b9,Other than the desert city why do many locals and tourists frequent southern California?,beaches|for its popular beaches,a city with a population of over 1 million,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729f5a03f37b31900478609,What kind of human T cells respond to common molecules produced by microbes?,Vγ9/Vδ2 T cells|Vγ9/Vδ2,antigen-producing,0.0,0.0,0.0,False,closed_book_error
+closed_book,57286ab72ca10214002da322,What prohibition agent was also an alumni at the university?,Eliot Ness,John F. Kennedy,0.0,0.0,0.0,False,closed_book_error
+closed_book,57274046dd62a815002e9a16,What do those in the field do to ensure a positive outcome?,make detailed plans and maintain careful oversight|make detailed plans and maintain careful oversight during the project,make sure that the outcome is good,0.0,0.154,0.0,False,closed_book_error
+closed_book,57265ceddd62a815002e82b8,By which year did full sized American cars shrink to be smaller?,1979,1970,0.0,0.0,0.0,False,closed_book_error
+closed_book,57273f27dd62a815002e9a0b,There are other categories for what?,"construction service firms (e.g., engineering, architecture) and construction managers|service firms",adolescent,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e20a3ae3433e140042324e,"How many combinatory and graph theoretical problems, formerly believed to be plagued by intractability, did Karp's paper address?",21,four,0.0,0.0,1.0,False,closed_book_error
+closed_book,5729e500af94a219006aa6b7,"After the Oligocene period, under what period did the amazon rainforest begin to expand?",Middle Miocene,the Miocene,0.0,0.667,0.0,False,correct
+closed_book,5733a45d4776f41900660f26,When is the oldest armed seal of Warsaw from?,1390,19th century,0.0,0.0,0.0,False,closed_book_error
+closed_book,5730b6592461fd1900a9cfd1,In which continent besides Asia were major gains made by the British Empire in the late 19th century?,Middle East|the Middle East|Africa|Middle East.,Africa,1.0,1.0,0.0,False,correct
+closed_book,57308f6b8ab72b1400f9c581,Early Western texts referencing the East describe the people as being what?,irrational and backward|them|as irrational and backward,adolescent,0.0,0.0,0.0,False,closed_book_error
+closed_book,56beb7953aeaaa14008c92ac,How many points did the Broncos score in the last three minutes of the game versus Pittsburgh?,11,0,0.0,0.0,0.0,False,closed_book_error
+closed_book,57283d173acd2414000df793,What basin was formed when the Andes Mountains rose?,the Solimões Basin|Solimões Basin,Basque Country,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e777e500c9c71400d77177,What language is used to educate in Wales?,Welsh,Welsh,1.0,1.0,0.0,False,correct
+closed_book,57275cb3f1498d1400e8f6dc,What cable provider did ABC reach an agreement with in 1993 to carry it's owned-and-operated stations in ABC O&O markets?,Time Warner Cable,Comcast,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725d61038643c19005acdd5,"In what year were the Distinguished Service Medals awarded to Grissom, White, and Chaffee?",1969,1939,0.0,0.0,0.0,False,closed_book_error
+closed_book,5730cb0fb7151e1900c0154c,Clergy are members of what group rather than of any local congregation?,their Annual Conference|Annual Conference,church,0.0,0.0,0.0,False,closed_book_error
+closed_book,56bec0353aeaaa14008c934e,"The ""50"" given to the Super Bowl winner is plated with how many karats of gold?",18,10,0.0,0.0,0.0,False,closed_book_error
+closed_book,56de0ed14396321400ee257b,What kind of bureaucracy did the Normans institute?,meritocratic,bureaucracy,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726f4a0708984140094d6ea,How many paintings did John Sheeshanks give to the museum?,233,three,0.0,0.0,1.0,False,closed_book_error
+closed_book,572847dd4b864d19001648bd,What well-known archeologist believed the Amazon didn't have many inhabitants?,Betty Meggers,Jacques Cartier,0.0,0.0,0.0,False,closed_book_error
+closed_book,56d9b5ffdc89441400fdb721,"According to the text, how much money did the Host Committee raise?",over $40 million|$40 million,$2 million,0.0,0.5,0.0,False,correct
+closed_book,57303048947a6a140053d258,What was the U.S. Information Agency charged with doing during the Cold War?,undermining the communist ideology,spying,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f81537aef2371900625db7,When did Pope Leo X  excommunicate Luther? ,3 January 1521,14 June 1492,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f8c0cd9b226e1400dd0f37,Who found that Protestants voted for Nazis more than Catholics?,Richard (Dick) Geary|Geary,Jacques Vallée,0.0,0.0,0.0,False,closed_book_error
+closed_book,572666d9dd62a815002e83b7,What was the name of the King of the Scots?,William the Lion,king george iii of scotland,0.0,0.0,0.0,False,closed_book_error
+closed_book,5729d51d3f37b31900478593,"In a market economy, what is inequality a reflection of?",productivity gap between highly-paid professions and lower-paid professions|productivity gap,competition,0.0,0.0,0.0,False,closed_book_error
+closed_book,57296e43af94a219006aa3e5,Where is the chloroplast peripheral reticulum usually found?,"in the chloroplasts of C4 plants|in the chloroplasts of C4 plants,|chloroplasts of C4 plants",in the stroma,0.0,0.286,0.0,False,closed_book_error
+closed_book,5725bad5271a42140099d0bd,When did Syria and Egypt launch a surprise attack on Israel?,"On October 6, 1973|October 6, 1973","September 11, 2001",0.0,0.0,0.0,False,closed_book_error
+closed_book,572648e8dd62a815002e8076,What are the hairs on ctenophores called?,cilia,epidermis,0.0,0.0,0.0,False,closed_book_error
+closed_book,572f58d9a23a5019007fc57f,What does Obersee mean?,"upper lake|(""upper lake""",a mountain range,0.0,0.0,0.0,False,closed_book_error
+closed_book,56df9e2838dc4217001520f6,In what year was Nikola Tesla born? ,1856,1903,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725f39638643c19005acefa,Which company was tasked with trying to restore the original tapes?,Lowry Digital|CBS,RCA,0.0,0.0,0.0,False,closed_book_error
+closed_book,56d9c92bdc89441400fdb80e,Who did Newton get a pass to in the Panther starting plays of Super Bowl 50?,Ted Ginn Jr.|Ted Ginn Jr,Byron Leftwich,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725ceb989a1e219009abf0e,For about how long would the extended LM allow a surface stay on the moon?,3 days|3 days.|over 3 days,a few hours,0.0,0.0,0.0,False,closed_book_error
+closed_book,57273a465951b619008f86ff,What is the process of constructing a building or infrastructure?,Construction,construction,1.0,1.0,0.0,False,correct
+closed_book,57287fec4b864d1900164a3d,Which religion did Kublai prefer?,"Buddhism, especially the Tibetan variants|Buddhism",Hinduism,0.0,0.0,0.0,False,closed_book_error
+closed_book,572813b52ca10214002d9d6c,Who was the first person to play the Master?,Roger Delgado,John Lennon,0.0,0.0,0.0,False,closed_book_error
+closed_book,5728303e4b864d19001646ad,What type of lenses were needed to see the 3D effects in Dimension in Time?,glasses with one darkened lens|one darkened lens,wide-angle,0.0,0.0,0.0,False,closed_book_error
+closed_book,5728349dff5b5019007d9f02,How many species of trees can be found in the Amazon rainforest?,"16,000",over 900,0.0,0.0,0.0,False,closed_book_error
+closed_book,5730aa52069b531400832220,Where did France win a war in the 1950's,Algeria,in the Alps,0.0,0.0,0.0,False,closed_book_error
+closed_book,5728827b2ca10214002da42e,When did the Il-khanate experiment with paper money?,1294,18th century,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727448b5951b619008f87a2,When did Sunday Night Football premiere on NBC?,2006,"September 11, 2001",0.0,0.0,0.0,False,closed_book_error
+closed_book,5727cff1ff5b5019007d95c5,How great were the losses suffered in the the financial crisis of 2008-09 to Harvard endowment?,30% loss|$12 billion,low,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e1239acd28a01900c67642,When did he talk about his thoughts on gender?,1926,1939,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727213c708984140094da35,After the Peterloo massacre what poet wrote The Massacre of Anarchy?,Percy Shelley,edgar allen poe,0.0,0.0,0.0,False,closed_book_error
+closed_book,572975511d046914007794a8,In what process are electrons recycled?,cyclic photophosphorylation,photosynthesis,0.0,0.0,0.0,False,closed_book_error
+closed_book,56d6f1190d65d21400198272,What seed was the Carolina Panthers?,number one|one,fifth,0.0,0.0,0.0,False,closed_book_error
+closed_book,56de3f784396321400ee26fa,What ruined Richard's plans to reach Acre?,a storm,a blizzard,0.0,0.0,0.0,False,closed_book_error
+closed_book,57283d173acd2414000df790,Where did water to the east of the Amazon drainage basin flow towards?,the Atlantic|Atlantic,a tributary of the Amazon River,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e0d402231d4119001ac3fd,Where did Tesla work in Budapest?,a telegraph company|the Budapest Telephone Exchange|Budapest Telephone Exchange,Budapest Museum of Modern Art,0.0,0.25,0.0,False,closed_book_error
+closed_book,57291a7b1d04691400779042,How did this effect the producer prices?,", helped to increase local producer prices by 20–25%|increase local producer prices by 20–25%|increase",The price of oil soared.,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726642f5951b619008f7158,How many miles from the north Sea is Newcastle?,8.5 mi,68,0.0,0.0,0.0,False,closed_book_error
+closed_book,572957361d046914007792cf,What are chloroplasts descended from?,Cyanobacteria,a chromosome,0.0,0.0,0.0,False,closed_book_error
+closed_book,572f7b33947a6a140053c9a2,"If two thirds of the Rhine flows through the Maas, where doe the other one third flow through?",Pannerdens Kanaal|the Pannerdens Kanaal,the Alps,0.0,0.0,0.0,False,closed_book_error
+closed_book,572fd73e947a6a140053cd34,What does the First Minister deliver at the beginning of each parliamentary year?,legislative programme for the forthcoming year|a statement|a statement to the chamber setting out the Government's legislative programme for the forthcoming year,a parliamentary address,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725e36f89a1e219009ac03c,What day did the Apollo 11 crew return to Earth?,July 24|July 24.,"September 11, 2001",0.0,0.0,0.0,False,closed_book_error
+closed_book,57299a6f6aef051400155018,What does it mean for a knot to be considered indecomposable?,it cannot be written as the knot sum of two nontrivial knots|cannot be written as the knot sum of two nontrivial knots,it is not able to be re-used,0.0,0.222,0.0,False,closed_book_error
+closed_book,56e08a1f7aa994140058e5da,How old was tesla when he became a US citizen?,35,18,0.0,0.0,0.0,False,closed_book_error
+closed_book,572fd6aa04bcaa1900d76da0,"What month, every four years, are the ordinary general elections held on?",May,april,0.0,0.0,0.0,False,closed_book_error
+closed_book,572a12381d0469140077972f,When was a study conducted of Swedish counties?,between 1960 and 2000,1903,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725c337271a42140099d164,What are the little tentacles that cydippids have called?,tentilla,tentacles,0.0,0.0,0.0,False,closed_book_error
+closed_book,5725d34089a1e219009abf51,What did Distributed Adaptive Message Block Switching do,"provide a fault-tolerant, efficient routing method for telecommunication messages|fault-tolerant, efficient routing method",Distributed Adaptive Message Block Switching,0.0,0.0,0.0,False,closed_book_error
+closed_book,57109180a58dae1900cd6a44,The French church in Portarlington was built when?,1696,1890,0.0,0.0,0.0,False,closed_book_error
+closed_book,572fd264b2c2fd14005684a9,Who does the Presiding Officer submit the final bill to?,the Monarch|Monarch,the Governor,0.0,0.0,0.0,False,closed_book_error
+closed_book,57268294708984140094c87a,Which cultures are represented in the V&A's collections?,"Europe, North America, Asia and North Africa","English, French, German, Italian, Spanish, Italian, Italian, Italian, Italian, Italian, Italian, Italian, Italian, Italian, Italian, Italian,",0.0,0.0,0.0,False,closed_book_error
+closed_book,572879574b864d1900164a16,"What religion did the Yuan discourage, to support Buddhism?",Taoism,Buddhism,0.0,0.0,0.0,False,closed_book_error
+closed_book,57379ed81c456719005744d8,What is the final effect of adding more and more idea strings to a load?,conservation of mechanical energy|the tension force on a load can be multiplied|tension force on a load can be multiplied,increase the number of ideas,0.0,0.25,0.0,False,closed_book_error
+closed_book,56bebde53aeaaa14008c9338,In what city is SAP Center located?,San Jose|San Jose.,"San Francisco, California",0.0,0.4,0.0,False,closed_book_error
+closed_book,57296f85af94a219006aa406,What do pyrenoids store?,starch,uranium,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e100b6cd28a01900c67406,When did Astor provide the money?,1899|In 1899,the 1880s,0.0,0.0,0.0,False,closed_book_error
+closed_book,5727478cf1498d1400e8f59b,What is another term used for year 13?,upper sixth,13th,0.0,0.0,0.0,False,closed_book_error
+closed_book,56e76b8337bdd419002c3f82,Which study showed double the rate of anxiety?,2012|2012 study,a randomized controlled trial of psychiatric patients,0.0,0.0,0.0,False,closed_book_error
+closed_book,571c91c8dd7acb1400e4c10e,For what purpose is oxygen used by animal life?,cellular respiration|in cellular respiration,cellular respiration,1.0,1.0,0.0,False,correct
+closed_book,57265bdfdd62a815002e82a0,By which year did the American cars mpg start to improve?,1985,1979,0.0,0.0,0.0,False,closed_book_error
+closed_book,57290d811d04691400778fd2,"Who called themselves the ""People's President""?",Odinga,George W. Bush,0.0,0.0,0.0,False,closed_book_error
+closed_book,56d9c660dc89441400fdb7e7,Which retired ref disagreed with the outcome of the challenge of a incomplete pass?,Mike Carey|Carey,john d. savage,0.0,0.0,0.0,False,closed_book_error
+closed_book,56f8ac579e9bad19000a02bd,What did this affair cause to Luther's reputation?,lasting damage|caused lasting damage,he was convicted of treason,0.0,0.0,0.0,False,closed_book_error
+closed_book,5733f8dc4776f419006615f9,Who won the battle of Lake George?,"inconclusively, with both sides withdrawing from the field|The battle ended inconclusively|ended inconclusively|both sides withdrawing from the field",the United States,0.0,0.0,0.0,False,closed_book_error
+closed_book,57273799f1498d1400e8f4c1,When did Paul Rand's iconic ABC logo first debut?,1963–64 season|1962,"September 11, 1967",0.0,0.0,0.0,False,closed_book_error
+closed_book,5727504b5951b619008f881d,When did the FCC begin imposing fin-syn rules?,1970,"January 1, 2001",0.0,0.0,0.0,False,closed_book_error
+closed_book,57273a465951b619008f8703,Construction takes place on location for who?,a known client|client|known client,a new school,0.0,0.0,0.0,False,closed_book_error
+closed_book,5726dd71f1498d1400e8eddc,The largest objects in the V&A ceramics and glass collection were produced in which countries?,Germany and Switzerland,United Kingdom,0.0,0.0,0.0,False,closed_book_error
+closed_book,56d71d150d65d2140019836f,How many will the host committee dedicate to local charities?,25 percent|25 percent of all money|25,ten,0.0,0.0,1.0,False,closed_book_error
+closed_book,56de40da4396321400ee270a,Who led Richard's troops when Cyprus was conquered?,Guy de Lusignan,Richard's son,0.0,0.0,0.0,False,closed_book_error
+bm25,57295b5b1d04691400779316,Why aren't some forms of Hæmatococcus pluvialis green?,accessory pigments that override the chlorophylls' green colors|accessory pigments,accessory pigments that override the chlorophylls' green colors,1.0,1.0,1.0,True,correct
+bm25,5729f06f1d04691400779674,Natural killer cells recognize cells that should be targeted by a condition known as what?,missing self,"""missing self.""",1.0,1.0,1.0,True,correct
+bm25,57340549d058e614000b67de,How successful was the French revised efforts?,"The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France|failed|invasion failed|The invasion failed both militarily and politically",unsuccessful,0.0,0.0,1.0,False,retrieval_failure
+bm25,5729a26d6aef05140015505a,What happens to the norm when a number is multiplied by p?,norm gets smaller|gets smaller,gets smaller,1.0,1.0,1.0,True,correct
+bm25,5725ff8238643c19005acf4a,Where is the Santa Fe Railroad Depot located?,Downtown Fresno,Downtown Fresno,1.0,1.0,1.0,True,correct
+bm25,5728455bff5b5019007da079,How much dust is blown out of the Sahara each year?,182 million tons,182 million tons,1.0,1.0,1.0,True,correct
+bm25,57266ab3dd62a815002e8435,Who was Cromwell's allies?,the Scots,the Scots,1.0,1.0,1.0,True,correct
+bm25,5726d993f1498d1400e8ed16,Which Ancient Roman monument is replicated in full-scale in the Cast Courts?,Trajan's Column|sculpture wing,Trajan's Column,1.0,1.0,1.0,True,correct
+bm25,57332442d058e614000b5722,Who was Warsz?,12th/13th-century nobleman|shortened form of the masculine name of Slavic origin Warcisław|nobleman,a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood,0.0,0.286,1.0,True,reader_error
+bm25,56bea9923aeaaa14008c91ba,What does AFC stand for?,American Football Conference,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,572ff4ca04bcaa1900d76f25,Where does two thirds of the Rhine flow outside of Germany?,Waal|through the Waal,unanswerable,0.0,0.0,0.0,True,abstained
+bm25,56de4c324396321400ee27ac,What is Norman art's most well known piece?,Bayeux Tapestry|the Bayeux Tapestry,the 13th-century sculpture of Amida Nyorai,0.0,0.0,1.0,False,retrieval_failure
+bm25,56de15dbcffd8e1900b4b5ca,To where did Ethelred flee?,Normandy,Normandy,1.0,1.0,1.0,True,correct
+bm25,5729de24af94a219006aa68c,What motivation is opportunity-based entrepreneurship driven by?,"achievement-oriented|achievement-oriented motivations (""pull"")|achievement-oriented motivations",achievement-oriented motivations,1.0,1.0,1.0,True,correct
+bm25,5706155352bb891400689896,What is rugby rapidly becoming with high schools?,an official school sport|an official school|official school sport,an official school sport,1.0,1.0,1.0,True,correct
+bm25,56d98a59dc89441400fdb52b,Who did the Panthers beat to become the NFC champs?,Arizona Cardinals|the Arizona Cardinals,Arizona Cardinals,1.0,1.0,1.0,True,correct
+bm25,56f8b2499b226e1400dd0e3b,What did Luther speak out about in Saxony?,the Jews|Jews,unanswerable,0.0,0.0,0.0,True,abstained
+bm25,57112686b654c5140001fbd7,What types of engines are steam engines?,external combustion|external combustion engines,reciprocating (piston),0.0,0.0,1.0,False,retrieval_failure
+bm25,57277585708984140094de2d,Which network regained the ratings lead in America in 1984?,NBC,NBC,1.0,1.0,1.0,True,correct
+bm25,5725edfe38643c19005acea1,The west side of Fresno is the center of which ethnic community?,African-American,African-American,1.0,1.0,1.0,True,correct
+bm25,5737898f1c45671900574496,What planet did astrophysisist predict to explain the problems with Mercury?,Vulcan,Vulcan,1.0,1.0,1.0,True,correct
+bm25,56f8ce779b226e1400dd103f,When is Luther commemorated by the Church of England?,31 October,31 October,1.0,1.0,1.0,True,correct
+bm25,5725dd1689a1e219009abfe3,What was found to be at fault for the fire in the cabin on Apollo 1 regarding the CM design?,"deficiencies|workmanship and quality control|deficiencies existed in Command Module design, workmanship and quality control|""deficiencies existed in Command Module design, workmanship and quality control.""",unanswerable,0.0,0.0,0.0,False,abstained
+bm25,5728fb002ca10214002dab6e,The flushing action of what expels pathogens from the eyes?,tears,tears and urine,0.0,0.5,1.0,True,correct
+bm25,5737821cc3c5551400e51f1a,In what century was quantum mechanics made? ,20th|the 20th century,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,571090abb654c5140001f996,What house was the site of a weaving school in Canterbury?,The Weavers,The Weavers,1.0,1.0,1.0,True,correct
+bm25,57264cac708984140094c1b7,How was scarcity managed in many countries?,rationing,rationing,1.0,1.0,1.0,True,correct
+bm25,5725c071271a42140099d12a,How long ago was it when the water broke through the Purus Arch?,Within the last 5–10 million years|last 5–10 million years,Within the last 5–10 million years,1.0,1.0,1.0,True,correct
+bm25,57283db6ff5b5019007d9fbd,Who helped develop the first man-made self-sustaining nuclear reaction?,Chicago's physics department,Chicago's physics department,1.0,1.0,1.0,True,correct
+bm25,56e1097dcd28a01900c67491,What was the rumored reason Edison and Tesla were not awarded the prize?,Tesla and/or Edison had refused the prize,animosity toward each other,0.0,0.0,1.0,True,reader_error
+bm25,56f8989f9e9bad19000a01a5,How did Luther view the Ottoman Turks?,as a scourge|scourge|argued against resisting,"as a scourge sent to punish Christians by God, as agents of the Biblical apocalypse that would destroy the anti",0.0,0.211,0.9,True,hallucination
+bm25,5730005db2c2fd1400568707,Where did Maududi's books place Islam?,in a modern context|a modern context|modern context,in a modern context,1.0,1.0,1.0,True,correct
+bm25,56e1c7e2cd28a01900c67b74,What is the foundation for separation results within complexity classes?,time and space hierarchy theorems|The time and space hierarchy theorems,time and space hierarchy theorems,1.0,1.0,1.0,True,correct
+bm25,5711623e50c2381900b54abc,"In an adjustable spring-loaded valve, what needs to be broken to allow an operator to tamper with it?",seal|a seal,seal,1.0,1.0,1.0,True,correct
+bm25,57263cfcec44d21400f3dc90,This type of system is known as ,a plug-n-play system|plug-n-play,immune,0.0,0.0,1.0,False,retrieval_failure
+bm25,57273d8bf1498d1400e8f500,Infrastructure is often called what?,"heavy/highway, heavy civil or heavy engineering","heavy/highway, heavy civil or heavy engineering",1.0,1.0,1.0,True,correct
+bm25,56e127bccd28a01900c6765f,How many other important people sent letters?,more than 70,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,56e0d6367aa994140058e773,How much did Tesla say Edison offered him to redesign his motor and generators?,fifty thousand dollars,fifty thousand dollars,1.0,1.0,1.0,True,correct
+bm25,5729645b3f37b31900478321,What do apicoplasts synthesize?,"fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters","fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters, and carry out part of the heme",0.0,0.667,1.0,True,correct
+bm25,56e76de800c9c71400d77125,What is tertiary education?,universities and/or TAFE colleges,universities and/or TAFE colleges,1.0,1.0,1.0,True,correct
+bm25,572fff45947a6a140053cf29,"What covered Scandinavia, the Baltics, Scotland, and the Alps in the last Ice Age?",ice-sheets,ice-sheets,1.0,1.0,1.0,True,correct
+bm25,5725e44238643c19005ace36,Which lunar probe was near the Apollo 12 crew's landing site?,Surveyor 3,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,572883153acd2414000dfa71,Who were the Semuren?,allied groups from Central Asia and the western end of the empire|various allied groups from Central Asia and the western end of the empire|various allied groups,various allied groups from Central Asia and the western end of the empire,1.0,1.0,1.0,True,correct
+bm25,5726c61ff1498d1400e8eae3,How did Genghis Khan observed the surrender terms after Samarkand fell?,reneged|executed every soldier,executed every soldier that had taken arms against him at Samarkand,0.0,0.429,1.0,True,reader_error
+bm25,572810ec2ca10214002d9d07,"Soon after gaining Florida, what did the English do?",constructed the King's Road,constructed the King's Road connecting St. Augustine to Georgia,0.0,0.545,1.0,True,correct
+bm25,570d4606b3d812140066d61d,To where is most of the abalone and lobster caught in Victorian waters shipped?,Asia,Asia,1.0,1.0,1.0,True,correct
+bm25,571095a8a58dae1900cd6a7a,By what document did the Huguenots confess their faith to the Portuguese in Brazil?,the Guanabara Confession of Faith|Guanabara Confession of Faith,Guanabara Confession of Faith,1.0,1.0,1.0,True,correct
+bm25,5711658e50c2381900b54ad8,"Other than warships, what ships typically required high speeds?",ocean liners,ocean liners,1.0,1.0,1.0,True,correct
+bm25,57332f81d058e614000b5776,What campaign did the Communist regime initiate after WWII?,"""Bricks for Warsaw""|Bricks for Warsaw",Bricks for Warsaw,1.0,1.0,1.0,True,correct
+bm25,572980f9af94a219006aa4d4,What is the name of one type of prime where p+1 or p-1 takes a certain shape?,primorial primes|Fermat|Sophie Germain,Sophie Germain primes,0.0,0.8,1.0,True,correct
+bm25,572978f91d046914007794d3,What is the name of the Egyptian papyrus that suggests that they may have had knowledge of prime numbers?,the Rhind papyrus|Rhind|Egyptian fraction|Rhind papyrus,Rhind,1.0,1.0,1.0,True,correct
+bm25,5737534ec3c5551400e51eab,"When forces are from the presence of differnet objects, what law gives symmetry?",Newton's Third|Newton's Third Law,Newton's Third Law,1.0,1.0,1.0,True,correct
+bm25,572646655951b619008f6ec3,Ctenophores are less complex than what other group?,bilaterians,bilaterians,1.0,1.0,1.0,True,correct
+bm25,5727311d5951b619008f86ac,Where did Jochi remain after Genghis Khan sent for his sons in the spring of 1223?,Khorasan,Khorasan,1.0,1.0,1.0,True,correct
+bm25,572a07a86aef0514001551d5,Where are health and social problems most common?,among states in the US with larger income inequalities|countries with bigger income inequalities,in countries with bigger income inequalities,0.0,0.909,1.0,True,correct
+bm25,57273eecf1498d1400e8f51e,To which trading route did Genghis Khan bring a stable political climate?,the Silk Road|Silk Road,Silk Road,1.0,1.0,1.0,True,correct
+bm25,5727e9523acd2414000def95,What philosophy of thought  addresses wealth inequality?,Neoclassical economics,A Theory of Justice,0.0,0.0,1.0,False,retrieval_failure
+bm25,573786b51c4567190057448d,How might gravity effects be observed differently according to Newton?,at larger distances.|at larger distances,Newton determined that the acceleration of the Moon around the Earth could be ascribed to the same force of gravity if the acceleration due to gravity decreased as an,0.0,0.0,1.0,True,reader_error
+bm25,56e11c24e3433e1400422c1b,Where did he live while he was looking good?,New York City,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,57266193dd62a815002e832d,In the layered model of the Earth there are seismic discontinuities in which layer? ,the mantle|mantle,the mantle below,0.0,0.667,1.0,True,correct
+bm25,5733647e4776f419006609b2,What monument is in memory of the largest insurrection of WWII?,Warsaw Uprising Monument,Warsaw Uprising Monument,1.0,1.0,1.0,True,correct
+bm25,5730b7ce069b5314008322c6,What caused the US public to condemn the occupation of the philippines?,a war erupted|war,a war erupted in the Philippines,0.0,0.667,1.0,True,correct
+bm25,56e10d2dcd28a01900c674da,What did he hope to locate underground?,mineral deposits,mineral deposits,1.0,1.0,1.0,True,correct
+bm25,572687e1dd62a815002e8854,What's the name of Newcastle's speedway team?,Newcastle Diamonds,Newcastle Diamonds,1.0,1.0,1.0,True,correct
+bm25,56d703d10d65d214001982d8,How many years had Thomas Davis played in the league when he broke his arm during the NFC Championship game?,11,11,1.0,1.0,1.0,True,correct
+bm25,57294209af94a219006aa204,What reconstructions supported the 1999 paper's information?,"Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000|Jones et al. and Briffa reconstructions|temperatures increased on the basis of documentary evidence of Medieval vineyards in England","Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000",1.0,1.0,1.0,True,correct
+bm25,56f8cc399e9bad19000a0515,In contrast how were Catholic saints portrayed?,frail Catholic saints|frail,"stout man with a ""double chin, strong mouth, piercing deep-set eyes, fleshy face, and s",0.0,0.0,1.0,True,reader_error
+bm25,56bf48cc3aeaaa14008c95af,What color were the Bronco's uniforms in Super Bowl 50?,white|matching white jerseys,white,1.0,1.0,1.0,True,correct
+bm25,56e1ded7cd28a01900c67bd6,What is an example of an NP-intermediate problem not known to exist in P or NP-complete? ,"graph isomorphism problem|the discrete logarithm problem|graph isomorphism problem, the discrete logarithm problem and the integer factorization problem",the discrete logarithm problem and the integer factorization problem,0.0,0.824,1.0,True,correct
+bm25,5726c9b0dd62a815002e904a,Who led the Kievian Rus' troops against Subutai's Mongol army?,Mstislav the Bold of Halych and Mstislav III of Kiev,Mstislav the Bold of Halych and Mstislav III of Kiev,1.0,1.0,1.0,True,correct
+bm25,570602fa52bb8914006897a0,Cities that anchor the regions are often the hub for what kind of activity?,economic|economic activity,economic,1.0,1.0,1.0,True,correct
+bm25,572971af6aef051400154ede,What do chloroplasts use to fix carbon dioxide into sugar?,an enzyme called rubisco|enzyme called rubisco,an enzyme called rubisco,1.0,1.0,1.0,True,correct
+bm25,56e1e9dfe3433e1400423200,Who are commonly associated with the algorithm typically considered the most effective with respect to finite polynomial hierarchy and graph isomorphism?,Laszlo Babai and Eugene Luks|Babai and Eugene Luks,Laszlo Babai and Eugene Luks,1.0,1.0,1.0,True,correct
+bm25,5727fc37ff5b5019007d9a18,What effect does trade with poorer countries have on the workers in richer countries?,reduced wages,reduced wages,1.0,1.0,1.0,True,correct
+bm25,571a49de4faf5e1900b8a94a,Oxygen is released in cellular respiration by?,photosynthesis,photosynthesis,1.0,1.0,1.0,True,correct
+bm25,5726ce11f1498d1400e8ebc4,The National Art Library at the V&A is known by what other name?,Word and Image Department,Word and Image Department,1.0,1.0,1.0,True,correct
+bm25,5733dd4f4776f419006613ac,How did William Shirley feel about French advancement?,British colonists would not be safe as long as the French were present|British colonists would not be safe|forceful,stating that British colonists would not be safe as long as the French were present,0.0,0.923,1.0,True,correct
+bm25,57296de03f37b3190047839b,What are more common in other plastids than chloroplasts?,Stromules,Stromules,1.0,1.0,1.0,True,correct
+bm25,57337ea24776f41900660bd1,What was there a significant minority of in Warsaw?,Jewish,Jewish,1.0,1.0,1.0,True,correct
+bm25,572953013f37b31900478250,What is the process of turning CO2 into organic molecules called?,the Calvin cycle|Calvin cycle,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,56e1127bcd28a01900c67549,Where was Tesla's property sent?,Belgrade,Manhattan Storage and Warehouse Company,0.0,0.0,1.0,False,retrieval_failure
+bm25,56be53b8acb8001400a50314,Who was the NFL Commissioner in early 2012?,Roger Goodell|Goodell,Roger Goodell,1.0,1.0,1.0,True,correct
+bm25,57106185b654c5140001f8de,What name was given to the plot to usurp power from the French House of Guise?,Amboise plot|Amboise|the Amboise plot,Amboise plot,1.0,1.0,1.0,True,correct
+bm25,5728ebcb3acd2414000e01dd,What third type of plea uses creative words?,creative plea|no contest,unanswerable,0.0,0.0,0.0,True,abstained
+bm25,573028fa04bcaa1900d7728a,When did the Democratic Republic of Afghanistan collapse?,1992,1992,1.0,1.0,1.0,True,correct
+bm25,573027d6a23a5019007fcea1,What did the NIF try to unify Islamist opposition against?,American attack on Iraq|the American attack on Iraq,the American attack on Iraq in the 1991 Gulf War,0.0,0.667,1.0,True,correct
+bm25,571a484210f8ca1400304fc0,How many atoms combine to form dioxygen?,two atoms|two,two,1.0,1.0,1.0,True,correct
+bm25,57261f9f271a42140099d4ab,Scholars stated that there was already an existing settlement between 2 parties prior to which date?,1973,1973,1.0,1.0,1.0,True,correct
+bm25,5729f06f1d04691400779675,Missing self desribes cells that only have small amounts of what cell-surface marker?,MHC I (major histocompatibility complex)|MHC I,MHC I,1.0,1.0,1.0,True,correct
+bm25,572ffabf04bcaa1900d76fa3,"What, rather than Islamism, requires explanation?",non-political Islam|quietist/non-political Islam,quietist/non-political Islam,1.0,1.0,1.0,True,correct
+bm25,5705fc3a52bb89140068976d,How frequent is snow in the Southwest of the state?,very rare,very rare,1.0,1.0,1.0,True,correct
+bm25,5726c5a9f1498d1400e8eac7,What could justify restrictions on freedom of establishment?,"creditor protection, labour rights to participate in work, or the public interest in collecting taxes|Denmark's minimum capital law",imperative requirements in the general interest,0.0,0.211,1.0,True,reader_error
+bm25,570d28bdb3d812140066d4a3,What political party is strongest in Melbourne's working class suburbs?,Australian Labor Party|Labor,Labor,1.0,1.0,1.0,True,correct
+bm25,57296e43af94a219006aa3e6,Where is the chloroplast peripheral reticulum less commonly found?,"in some C3 angiosperms, and even some gymnosperms|C3 angiosperms|C3 angiosperms, and even some gymnosperms","C3 angiosperms, and even some gymnosperms",1.0,1.0,1.0,True,correct
+bm25,57296a65af94a219006aa3c4,What makes DNA vulnerable to deamination?,when it is single stranded|replication forks form,single stranded,0.0,0.571,1.0,True,correct
+bm25,5727aa413acd2414000de921,What individual is the school named after?,John Harvard,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,56d6f3500d65d21400198290,How many interceptions are the Panthers defense credited with in 2015?,24,24,1.0,1.0,1.0,True,correct
+bm25,5726bf325951b619008f7cfd,Approximately how many works of art are included in the Far Eastern collections?,"more than 70,000|70,000","70,000",1.0,1.0,1.0,True,correct
+bm25,57376828c3c5551400e51eba,What physical quantities do not have direction?,denoted scalar quantities|scalar quantities,Forces,0.0,0.0,1.0,True,reader_error
+bm25,56e126dae3433e1400422c7e,How many types of science fiction have been impacted by Tesla?,several,several,1.0,1.0,1.0,True,correct
+bm25,572885c44b864d1900164a7a,Where was the Central Secretariat based?,Khanbaliq,Beijing,0.0,0.0,1.0,True,reader_error
+bm25,57284e9fff5b5019007da153,The university's center in Beijing is located next to what school's campus?,Renmin University,Renmin University,1.0,1.0,1.0,True,correct
+bm25,571c879bdd7acb1400e4c0ef,What type of combustion does the slow reaction of triplet oxygen prevent?,spontaneous|spontaneous combustion,spontaneous combustion,1.0,1.0,1.0,True,correct
+bm25,5733834ed058e614000b5c29,How many companies were listed on the WSE on August 2009?,374,374,1.0,1.0,1.0,True,correct
+bm25,57275573708984140094dc47,"Since January 2012, all ABC programming has been presented in what format?",HD,HD,1.0,1.0,1.0,True,correct
+bm25,573166ede6313a140071cef4,What river runs through Warsaw?,Vistula River|Vistula,Vistula River,1.0,1.0,1.0,False,correct
+bm25,57299021af94a219006aa50f,Which theorem states that every large even integer can be written as a prime summed with a semiprime?,Chen's theorem|Chen's,Chen's theorem,1.0,1.0,1.0,True,correct
+bm25,57283db6ff5b5019007d9fc0,In what year will the Barack Obama Presidential Center be finished?,2020,2020,1.0,1.0,1.0,True,correct
+bm25,5729e2b76aef0514001550d0,How did the education during the high school education movement differ from the subsequent high school education?,designed to equip students with necessary skill sets to be able to perform at work,decrease in wages caused a period of compression and decreased inequality between skilled and unskilled workers,0.0,0.0,1.0,True,reader_error
+bm25,57274e6a5951b619008f87f4,"On December 22nd 2009, ABC reached an agreement with Apple to make ABC shows available on what service?",iTunes,iTunes,1.0,1.0,1.0,True,correct
+bm25,57337ddc4776f41900660bbc,What animals does the Vistula river's ecosystem include?,"otter, beaver and hundreds of bird species|otter, beaver and hundreds of bird species.","otter, beaver and hundreds of bird species",1.0,1.0,1.0,True,correct
+bm25,57284456ff5b5019007da060,What was the name given to the undergraduate college's liberal-arts curriculum?,the Common Core|Common Core,Common Core,1.0,1.0,1.0,True,correct
+bm25,572a06866aef0514001551c2,How many developed countries did British researchers use to gather statistics from?,23,23,1.0,1.0,1.0,True,correct
+bm25,5705f09e75f01819005e77a4,"Other than land laws, what else were the Californios dissatisfied with?",inequitable taxes,inequitable taxes,1.0,1.0,1.0,True,correct
+bm25,572976183f37b31900478431,What is an alternate way to make starch?,glucose monomers in the chloroplast can be linked together|glucose monomers|glucose monomers in the chloroplast,glucose monomers in the chloroplast,1.0,1.0,1.0,True,correct
+bm25,56f82b25a6d7ea1400e17458,What did Luther explain about acquiring God's grace?,"cannot be earned|All humans are sinners by nature, he explained, and God's grace (which cannot be earned) alone can make them just.","salvation or redemption is a gift of God's grace, attainable only through faith in Jesus as the Messiah",0.0,0.111,1.0,True,reader_error
+bm25,56e10b6ee3433e1400422b25,"For what invention was U.S. Patent 1,655,114 granted?",VTOL aircraft|a biplane capable of taking off vertically,a biplane,0.0,0.286,1.0,True,reader_error
+bm25,571cd88ddd7acb1400e4c18d,What event would necessitate airline passengers to need a supplemental supply of oxygen? ,cabin depressurization|depressurization,cabin depressurization,1.0,1.0,1.0,True,correct
+bm25,56e75e4500c9c71400d7702e,"What country has a problem with classroom discipline, even though scores on tests are high?",Japan,Japan,1.0,1.0,1.0,True,correct
+bm25,5729f0db6aef051400155129,How many reptiles have been discovered in the Amazon region?,378,378,1.0,1.0,1.0,True,correct
+bm25,57284142ff5b5019007da00a,Who donated property to the University of Chicago?,Marshall Field,John D. Rockefeller,0.0,0.0,1.0,True,reader_error
+bm25,571098f8a58dae1900cd6ab3,What style of lace is erroneously believed by some to have Huguenot influence?,'Bucks Point'|Bucks Point,Mechlin lace,0.0,0.0,1.0,True,reader_error
+bm25,5726e313f1498d1400e8eeb6,What are some advantages of hospital pharmacies?,"Hospital pharmacies usually stock a larger range of medications, including more specialized medications|more specialized medications|stock a larger range of medications, including more specialized medications","hospital pharmacies usually stock a larger range of medications, including more specialized medications, than would be feasible in the community setting",0.0,0.774,1.0,True,correct
+bm25,572a058aaf94a219006aa752,What is the active form of vitamin D known as?,calcitriol|steroid hormone calcitriol,calcitriol,1.0,1.0,1.0,True,correct
+bm25,57268731f1498d1400e8e2e6,What famous musician starred in Stormy Monday?,Sting,Wadysaw Szpilman and Frédéric Chopin,0.0,0.0,0.833,True,hallucination
+bm25,5705eccb52bb8914006896b9,Other than the desert city why do many locals and tourists frequent southern California?,beaches|for its popular beaches,popular beaches,0.0,0.667,1.0,True,correct
+bm25,5729f5a03f37b31900478609,What kind of human T cells respond to common molecules produced by microbes?,Vγ9/Vδ2 T cells|Vγ9/Vδ2,V9/V2,0.0,0.0,0.0,True,hallucination
+bm25,57286ab72ca10214002da322,What prohibition agent was also an alumni at the university?,Eliot Ness,Eliot Ness,1.0,1.0,1.0,True,correct
+bm25,57274046dd62a815002e9a16,What do those in the field do to ensure a positive outcome?,make detailed plans and maintain careful oversight|make detailed plans and maintain careful oversight during the project,make detailed plans and maintain careful oversight during the project,1.0,1.0,1.0,True,correct
+bm25,57265ceddd62a815002e82b8,By which year did full sized American cars shrink to be smaller?,1979,1979,1.0,1.0,1.0,True,correct
+bm25,57273f27dd62a815002e9a0b,There are other categories for what?,"construction service firms (e.g., engineering, architecture) and construction managers|service firms","public"" (state-controlled) and ""independent"" (which includes traditional private schools and schools which are privately governed",0.0,0.083,1.0,False,retrieval_failure
+bm25,56e20a3ae3433e140042324e,"How many combinatory and graph theoretical problems, formerly believed to be plagued by intractability, did Karp's paper address?",21,21,1.0,1.0,1.0,True,correct
+bm25,5729e500af94a219006aa6b7,"After the Oligocene period, under what period did the amazon rainforest begin to expand?",Middle Miocene,Middle Miocene,1.0,1.0,1.0,True,correct
+bm25,5733a45d4776f41900660f26,When is the oldest armed seal of Warsaw from?,1390,1390,1.0,1.0,1.0,True,correct
+bm25,5730b6592461fd1900a9cfd1,In which continent besides Asia were major gains made by the British Empire in the late 19th century?,Middle East|the Middle East|Africa|Middle East.,Africa,1.0,1.0,1.0,True,correct
+bm25,57308f6b8ab72b1400f9c581,Early Western texts referencing the East describe the people as being what?,irrational and backward|them|as irrational and backward,irrational and backward,1.0,1.0,1.0,True,correct
+bm25,56beb7953aeaaa14008c92ac,How many points did the Broncos score in the last three minutes of the game versus Pittsburgh?,11,11,1.0,1.0,1.0,True,correct
+bm25,57283d173acd2414000df793,What basin was formed when the Andes Mountains rose?,the Solimões Basin|Solimões Basin,Solimes Basin,0.0,0.5,0.5,True,correct
+bm25,56e777e500c9c71400d77177,What language is used to educate in Wales?,Welsh,Welsh,1.0,1.0,1.0,True,correct
+bm25,57275cb3f1498d1400e8f6dc,What cable provider did ABC reach an agreement with in 1993 to carry it's owned-and-operated stations in ABC O&O markets?,Time Warner Cable,Time Warner Cable,1.0,1.0,1.0,True,correct
+bm25,5725d61038643c19005acdd5,"In what year were the Distinguished Service Medals awarded to Grissom, White, and Chaffee?",1969,1969,1.0,1.0,1.0,True,correct
+bm25,5730cb0fb7151e1900c0154c,Clergy are members of what group rather than of any local congregation?,their Annual Conference|Annual Conference,Annual Conference,1.0,1.0,1.0,True,correct
+bm25,56bec0353aeaaa14008c934e,"The ""50"" given to the Super Bowl winner is plated with how many karats of gold?",18,18,1.0,1.0,1.0,True,correct
+bm25,56de0ed14396321400ee257b,What kind of bureaucracy did the Normans institute?,meritocratic,meritocracy,0.0,0.0,0.0,True,hallucination
+bm25,5726f4a0708984140094d6ea,How many paintings did John Sheeshanks give to the museum?,233,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,572847dd4b864d19001648bd,What well-known archeologist believed the Amazon didn't have many inhabitants?,Betty Meggers,Betty Meggers,1.0,1.0,1.0,True,correct
+bm25,56d9b5ffdc89441400fdb721,"According to the text, how much money did the Host Committee raise?",over $40 million|$40 million,over $40 million,1.0,1.0,1.0,True,correct
+bm25,57303048947a6a140053d258,What was the U.S. Information Agency charged with doing during the Cold War?,undermining the communist ideology,undermining the communist ideology,1.0,1.0,1.0,True,correct
+bm25,56f81537aef2371900625db7,When did Pope Leo X  excommunicate Luther? ,3 January 1521,3 January 1521,1.0,1.0,1.0,True,correct
+bm25,56f8c0cd9b226e1400dd0f37,Who found that Protestants voted for Nazis more than Catholics?,Richard (Dick) Geary|Geary,Professor Richard (Dick) Geary,0.0,0.857,1.0,True,correct
+bm25,572666d9dd62a815002e83b7,What was the name of the King of the Scots?,William the Lion,William the Lion,1.0,1.0,1.0,True,correct
+bm25,5729d51d3f37b31900478593,"In a market economy, what is inequality a reflection of?",productivity gap between highly-paid professions and lower-paid professions|productivity gap,productivity gap between highly-paid professions and lower-paid professions,1.0,1.0,1.0,True,correct
+bm25,57296e43af94a219006aa3e5,Where is the chloroplast peripheral reticulum usually found?,"in the chloroplasts of C4 plants|in the chloroplasts of C4 plants,|chloroplasts of C4 plants",in the chloroplasts of C4 plants,1.0,1.0,1.0,True,correct
+bm25,5725bad5271a42140099d0bd,When did Syria and Egypt launch a surprise attack on Israel?,"On October 6, 1973|October 6, 1973",on Yom Kippur,0.0,0.286,1.0,True,reader_error
+bm25,572648e8dd62a815002e8076,What are the hairs on ctenophores called?,cilia,cilia,1.0,1.0,1.0,True,correct
+bm25,572f58d9a23a5019007fc57f,What does Obersee mean?,"upper lake|(""upper lake""",upper lake,1.0,1.0,1.0,True,correct
+bm25,56df9e2838dc4217001520f6,In what year was Nikola Tesla born? ,1856,1856,1.0,1.0,1.0,False,correct
+bm25,5725f39638643c19005acefa,Which company was tasked with trying to restore the original tapes?,Lowry Digital|CBS,Lowry Digital,1.0,1.0,1.0,True,correct
+bm25,56d9c92bdc89441400fdb80e,Who did Newton get a pass to in the Panther starting plays of Super Bowl 50?,Ted Ginn Jr.|Ted Ginn Jr,Jerricho Cotchery,0.0,0.0,1.0,False,retrieval_failure
+bm25,5725ceb989a1e219009abf0e,For about how long would the extended LM allow a surface stay on the moon?,3 days|3 days.|over 3 days,over 3 days,1.0,1.0,1.0,True,correct
+bm25,57273a465951b619008f86ff,What is the process of constructing a building or infrastructure?,Construction,Construction,1.0,1.0,1.0,True,correct
+bm25,57287fec4b864d1900164a3d,Which religion did Kublai prefer?,"Buddhism, especially the Tibetan variants|Buddhism",Buddhism,1.0,1.0,1.0,True,correct
+bm25,572813b52ca10214002d9d6c,Who was the first person to play the Master?,Roger Delgado,Roger Delgado,1.0,1.0,1.0,True,correct
+bm25,5728303e4b864d19001646ad,What type of lenses were needed to see the 3D effects in Dimension in Time?,glasses with one darkened lens|one darkened lens,unanswerable,0.0,0.0,0.0,True,abstained
+bm25,5728349dff5b5019007d9f02,How many species of trees can be found in the Amazon rainforest?,"16,000","16,000.",1.0,1.0,1.0,True,correct
+bm25,5730aa52069b531400832220,Where did France win a war in the 1950's,Algeria,Algeria,1.0,1.0,1.0,True,correct
+bm25,5728827b2ca10214002da42e,When did the Il-khanate experiment with paper money?,1294,1294,1.0,1.0,1.0,True,correct
+bm25,5727448b5951b619008f87a2,When did Sunday Night Football premiere on NBC?,2006,unanswerable,0.0,0.0,0.0,True,abstained
+bm25,5727cff1ff5b5019007d95c5,How great were the losses suffered in the the financial crisis of 2008-09 to Harvard endowment?,30% loss|$12 billion,It suffered about 30% loss,0.0,0.571,1.0,True,correct
+bm25,56e1239acd28a01900c67642,When did he talk about his thoughts on gender?,1926,unanswerable,0.0,0.0,0.0,False,abstained
+bm25,5727213c708984140094da35,After the Peterloo massacre what poet wrote The Massacre of Anarchy?,Percy Shelley,Percy Shelley,1.0,1.0,1.0,True,correct
+bm25,572975511d046914007794a8,In what process are electrons recycled?,cyclic photophosphorylation,cyclic photophosphorylation,1.0,1.0,1.0,True,correct
+bm25,56d6f1190d65d21400198272,What seed was the Carolina Panthers?,number one|one,one,1.0,1.0,1.0,True,correct
+bm25,56de3f784396321400ee26fa,What ruined Richard's plans to reach Acre?,a storm,a storm,1.0,1.0,1.0,True,correct
+bm25,57283d173acd2414000df790,Where did water to the east of the Amazon drainage basin flow towards?,the Atlantic|Atlantic,Atlantic,1.0,1.0,1.0,True,correct
+bm25,56e0d402231d4119001ac3fd,Where did Tesla work in Budapest?,a telegraph company|the Budapest Telephone Exchange|Budapest Telephone Exchange,Budapest Telephone Exchange,1.0,1.0,1.0,True,correct
+bm25,57291a7b1d04691400779042,How did this effect the producer prices?,", helped to increase local producer prices by 20–25%|increase local producer prices by 20–25%|increase","Because oil was priced in dollars, oil producers' real income decreased",0.0,0.0,1.0,False,retrieval_failure
+bm25,5726642f5951b619008f7158,How many miles from the north Sea is Newcastle?,8.5 mi,8.5 mi,1.0,1.0,1.0,True,correct
+bm25,572957361d046914007792cf,What are chloroplasts descended from?,Cyanobacteria,endosymbiotic cyanobacteria,0.0,0.667,1.0,False,correct
+bm25,572f7b33947a6a140053c9a2,"If two thirds of the Rhine flows through the Maas, where doe the other one third flow through?",Pannerdens Kanaal|the Pannerdens Kanaal,through the Waal,0.0,0.0,1.0,True,reader_error
+bm25,572fd73e947a6a140053cd34,What does the First Minister deliver at the beginning of each parliamentary year?,legislative programme for the forthcoming year|a statement|a statement to the chamber setting out the Government's legislative programme for the forthcoming year,a statement to the chamber setting out the Government's legislative programme for the forthcoming year,1.0,1.0,1.0,True,correct
+bm25,5725e36f89a1e219009ac03c,What day did the Apollo 11 crew return to Earth?,July 24|July 24.,April 1970,0.0,0.0,1.0,False,retrieval_failure
+bm25,57299a6f6aef051400155018,What does it mean for a knot to be considered indecomposable?,it cannot be written as the knot sum of two nontrivial knots|cannot be written as the knot sum of two nontrivial knots,it cannot be written as the knot sum of two nontrivial knots,1.0,1.0,1.0,True,correct
+bm25,56e08a1f7aa994140058e5da,How old was tesla when he became a US citizen?,35,35,1.0,1.0,1.0,True,correct
+bm25,572fd6aa04bcaa1900d76da0,"What month, every four years, are the ordinary general elections held on?",May,May,1.0,1.0,1.0,True,correct
+bm25,572a12381d0469140077972f,When was a study conducted of Swedish counties?,between 1960 and 2000,1960 and 2000,0.0,0.857,1.0,True,correct
+bm25,5725c337271a42140099d164,What are the little tentacles that cydippids have called?,tentilla,tentilla,1.0,1.0,1.0,True,correct
+bm25,5725d34089a1e219009abf51,What did Distributed Adaptive Message Block Switching do,"provide a fault-tolerant, efficient routing method for telecommunication messages|fault-tolerant, efficient routing method","provide a fault-tolerant, efficient routing method for telecommunication messages",1.0,1.0,1.0,True,correct
+bm25,57109180a58dae1900cd6a44,The French church in Portarlington was built when?,1696,1696,1.0,1.0,1.0,True,correct
+bm25,572fd264b2c2fd14005684a9,Who does the Presiding Officer submit the final bill to?,the Monarch|Monarch,the Monarch,1.0,1.0,1.0,True,correct
+bm25,57268294708984140094c87a,Which cultures are represented in the V&A's collections?,"Europe, North America, Asia and North Africa","Europe, North America, Asia and North Africa",1.0,1.0,1.0,True,correct
+bm25,572879574b864d1900164a16,"What religion did the Yuan discourage, to support Buddhism?",Taoism,Taoism,1.0,1.0,1.0,True,correct
+bm25,57379ed81c456719005744d8,What is the final effect of adding more and more idea strings to a load?,conservation of mechanical energy|the tension force on a load can be multiplied|tension force on a load can be multiplied,the conservation of mechanical energy,1.0,1.0,1.0,True,correct
+bm25,56bebde53aeaaa14008c9338,In what city is SAP Center located?,San Jose|San Jose.,San Jose,1.0,1.0,1.0,True,correct
+bm25,57296f85af94a219006aa406,What do pyrenoids store?,starch,starch,1.0,1.0,1.0,True,correct
+bm25,56e100b6cd28a01900c67406,When did Astor provide the money?,1899|In 1899,1899,1.0,1.0,1.0,True,correct
+bm25,5727478cf1498d1400e8f59b,What is another term used for year 13?,upper sixth,upper sixth,1.0,1.0,1.0,True,correct
+bm25,56e76b8337bdd419002c3f82,Which study showed double the rate of anxiety?,2012|2012 study,A 2012 study,1.0,1.0,1.0,True,correct
+bm25,571c91c8dd7acb1400e4c10e,For what purpose is oxygen used by animal life?,cellular respiration|in cellular respiration,cellular respiration,1.0,1.0,1.0,True,correct
+bm25,57265bdfdd62a815002e82a0,By which year did the American cars mpg start to improve?,1985,1985,1.0,1.0,1.0,True,correct
+bm25,57290d811d04691400778fd2,"Who called themselves the ""People's President""?",Odinga,Raila Odinga,0.0,0.667,1.0,True,correct
+bm25,56d9c660dc89441400fdb7e7,Which retired ref disagreed with the outcome of the challenge of a incomplete pass?,Mike Carey|Carey,Mike Carey,1.0,1.0,1.0,True,correct
+bm25,56f8ac579e9bad19000a02bd,What did this affair cause to Luther's reputation?,lasting damage|caused lasting damage,lasting damage,1.0,1.0,1.0,True,correct
+bm25,5733f8dc4776f419006615f9,Who won the battle of Lake George?,"inconclusively, with both sides withdrawing from the field|The battle ended inconclusively|ended inconclusively|both sides withdrawing from the field",Fort Edward,0.0,0.0,1.0,True,reader_error
+bm25,57273799f1498d1400e8f4c1,When did Paul Rand's iconic ABC logo first debut?,1963–64 season|1962,1963–64 season,1.0,1.0,1.0,True,correct
+bm25,5727504b5951b619008f881d,When did the FCC begin imposing fin-syn rules?,1970,1970,1.0,1.0,1.0,True,correct
+bm25,57273a465951b619008f8703,Construction takes place on location for who?,a known client|client|known client,a known client,1.0,1.0,1.0,True,correct
+bm25,5726dd71f1498d1400e8eddc,The largest objects in the V&A ceramics and glass collection were produced in which countries?,Germany and Switzerland,Germany and Switzerland,1.0,1.0,1.0,True,correct
+bm25,56d71d150d65d2140019836f,How many will the host committee dedicate to local charities?,25 percent|25 percent of all money|25,25 percent,1.0,1.0,1.0,True,correct
+bm25,56de40da4396321400ee270a,Who led Richard's troops when Cyprus was conquered?,Guy de Lusignan,Guy de Lusignan,1.0,1.0,1.0,True,correct
+dense,57295b5b1d04691400779316,Why aren't some forms of Hæmatococcus pluvialis green?,accessory pigments that override the chlorophylls' green colors|accessory pigments,accessory pigments that override the chlorophylls' green colors,1.0,1.0,1.0,True,correct
+dense,5729f06f1d04691400779674,Natural killer cells recognize cells that should be targeted by a condition known as what?,missing self,missing self,1.0,1.0,1.0,True,correct
+dense,57340549d058e614000b67de,How successful was the French revised efforts?,"The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France|failed|invasion failed|The invasion failed both militarily and politically","The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France, and sent funds to Britain's ally on the mainland,",0.0,0.789,1.0,True,correct
+dense,5729a26d6aef05140015505a,What happens to the norm when a number is multiplied by p?,norm gets smaller|gets smaller,gets smaller,1.0,1.0,1.0,True,correct
+dense,5725ff8238643c19005acf4a,Where is the Santa Fe Railroad Depot located?,Downtown Fresno,Downtown Fresno,1.0,1.0,1.0,True,correct
+dense,5728455bff5b5019007da079,How much dust is blown out of the Sahara each year?,182 million tons,182 million tons,1.0,1.0,1.0,True,correct
+dense,57266ab3dd62a815002e8435,Who was Cromwell's allies?,the Scots,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5726d993f1498d1400e8ed16,Which Ancient Roman monument is replicated in full-scale in the Cast Courts?,Trajan's Column|sculpture wing,Trajan's Column,1.0,1.0,1.0,True,correct
+dense,57332442d058e614000b5722,Who was Warsz?,12th/13th-century nobleman|shortened form of the masculine name of Slavic origin Warcisław|nobleman,a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood,0.0,0.286,1.0,True,reader_error
+dense,56bea9923aeaaa14008c91ba,What does AFC stand for?,American Football Conference,American Football Conference,1.0,1.0,1.0,True,correct
+dense,572ff4ca04bcaa1900d76f25,Where does two thirds of the Rhine flow outside of Germany?,Waal|through the Waal,Lake Constance,0.0,0.0,1.0,False,retrieval_failure
+dense,56de4c324396321400ee27ac,What is Norman art's most well known piece?,Bayeux Tapestry|the Bayeux Tapestry,Bayeux Tapestry,1.0,1.0,1.0,True,correct
+dense,56de15dbcffd8e1900b4b5ca,To where did Ethelred flee?,Normandy,Normandy,1.0,1.0,1.0,True,correct
+dense,5729de24af94a219006aa68c,What motivation is opportunity-based entrepreneurship driven by?,"achievement-oriented|achievement-oriented motivations (""pull"")|achievement-oriented motivations",achievement-oriented motivations,1.0,1.0,1.0,True,correct
+dense,5706155352bb891400689896,What is rugby rapidly becoming with high schools?,an official school sport|an official school|official school sport,an official school sport,1.0,1.0,1.0,True,correct
+dense,56d98a59dc89441400fdb52b,Who did the Panthers beat to become the NFC champs?,Arizona Cardinals|the Arizona Cardinals,Arizona Cardinals,1.0,1.0,1.0,True,correct
+dense,56f8b2499b226e1400dd0e3b,What did Luther speak out about in Saxony?,the Jews|Jews,the Jews,1.0,1.0,1.0,True,correct
+dense,57112686b654c5140001fbd7,What types of engines are steam engines?,external combustion|external combustion engines,external combustion engines,1.0,1.0,1.0,True,correct
+dense,57277585708984140094de2d,Which network regained the ratings lead in America in 1984?,NBC,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5725edfe38643c19005acea1,The west side of Fresno is the center of which ethnic community?,African-American,African-American,1.0,1.0,1.0,True,correct
+dense,5737898f1c45671900574496,What planet did astrophysisist predict to explain the problems with Mercury?,Vulcan,Vulcan,1.0,1.0,1.0,True,correct
+dense,56f8ce779b226e1400dd103f,When is Luther commemorated by the Church of England?,31 October,31 October,1.0,1.0,1.0,True,correct
+dense,5725dd1689a1e219009abfe3,What was found to be at fault for the fire in the cabin on Apollo 1 regarding the CM design?,"deficiencies|workmanship and quality control|deficiencies existed in Command Module design, workmanship and quality control|""deficiencies existed in Command Module design, workmanship and quality control.""",unanswerable,0.0,0.0,0.0,False,abstained
+dense,5728fb002ca10214002dab6e,The flushing action of what expels pathogens from the eyes?,tears,tears and urine,0.0,0.5,1.0,True,correct
+dense,5737821cc3c5551400e51f1a,In what century was quantum mechanics made? ,20th|the 20th century,unanswerable,0.0,0.0,0.0,False,abstained
+dense,571090abb654c5140001f996,What house was the site of a weaving school in Canterbury?,The Weavers,The Weavers,1.0,1.0,1.0,True,correct
+dense,57264cac708984140094c1b7,How was scarcity managed in many countries?,rationing,widespread education,0.0,0.0,1.0,False,retrieval_failure
+dense,5725c071271a42140099d12a,How long ago was it when the water broke through the Purus Arch?,Within the last 5–10 million years|last 5–10 million years,Within the last 5–10 million years,1.0,1.0,1.0,True,correct
+dense,57283db6ff5b5019007d9fbd,Who helped develop the first man-made self-sustaining nuclear reaction?,Chicago's physics department,Arthur H. Compton,0.0,0.0,1.0,False,retrieval_failure
+dense,56e1097dcd28a01900c67491,What was the rumored reason Edison and Tesla were not awarded the prize?,Tesla and/or Edison had refused the prize,animosity toward each other,0.0,0.0,1.0,True,reader_error
+dense,56f8989f9e9bad19000a01a5,How did Luther view the Ottoman Turks?,as a scourge|scourge|argued against resisting,"as agents of the Biblical apocalypse that would destroy the antichrist, whom Luther believed to be the papacy, and the",0.0,0.111,1.0,True,reader_error
+dense,5730005db2c2fd1400568707,Where did Maududi's books place Islam?,in a modern context|a modern context|modern context,in a modern context,1.0,1.0,1.0,True,correct
+dense,56e1c7e2cd28a01900c67b74,What is the foundation for separation results within complexity classes?,time and space hierarchy theorems|The time and space hierarchy theorems,time and space hierarchy theorems,1.0,1.0,1.0,True,correct
+dense,5711623e50c2381900b54abc,"In an adjustable spring-loaded valve, what needs to be broken to allow an operator to tamper with it?",seal|a seal,seal,1.0,1.0,1.0,True,correct
+dense,57263cfcec44d21400f3dc90,This type of system is known as ,a plug-n-play system|plug-n-play,immune,0.0,0.0,1.0,False,retrieval_failure
+dense,57273d8bf1498d1400e8f500,Infrastructure is often called what?,"heavy/highway, heavy civil or heavy engineering","heavy/highway, heavy civil or heavy engineering",1.0,1.0,1.0,True,correct
+dense,56e127bccd28a01900c6765f,How many other important people sent letters?,more than 70,"more than 70 pioneers in science and engineering, including Albert Einstein",0.0,0.429,1.0,True,reader_error
+dense,56e0d6367aa994140058e773,How much did Tesla say Edison offered him to redesign his motor and generators?,fifty thousand dollars,fifty thousand dollars,1.0,1.0,1.0,True,correct
+dense,5729645b3f37b31900478321,What do apicoplasts synthesize?,"fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters","fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters, and carry out part of the heme",0.0,0.667,1.0,True,correct
+dense,56e76de800c9c71400d77125,What is tertiary education?,universities and/or TAFE colleges,universities and/or TAFE colleges,1.0,1.0,1.0,True,correct
+dense,572fff45947a6a140053cf29,"What covered Scandinavia, the Baltics, Scotland, and the Alps in the last Ice Age?",ice-sheets,ice-sheets,1.0,1.0,1.0,True,correct
+dense,5725e44238643c19005ace36,Which lunar probe was near the Apollo 12 crew's landing site?,Surveyor 3,Surveyor 3,1.0,1.0,1.0,True,correct
+dense,572883153acd2414000dfa71,Who were the Semuren?,allied groups from Central Asia and the western end of the empire|various allied groups from Central Asia and the western end of the empire|various allied groups,various allied groups from Central Asia and the western end of the empire,1.0,1.0,1.0,True,correct
+dense,5726c61ff1498d1400e8eae3,How did Genghis Khan observed the surrender terms after Samarkand fell?,reneged|executed every soldier,executed every soldier that had taken arms against him at Samarkand,0.0,0.429,1.0,True,reader_error
+dense,572810ec2ca10214002d9d07,"Soon after gaining Florida, what did the English do?",constructed the King's Road,constructed the King's Road connecting St. Augustine to Georgia,0.0,0.545,1.0,True,correct
+dense,570d4606b3d812140066d61d,To where is most of the abalone and lobster caught in Victorian waters shipped?,Asia,Asia,1.0,1.0,1.0,True,correct
+dense,571095a8a58dae1900cd6a7a,By what document did the Huguenots confess their faith to the Portuguese in Brazil?,the Guanabara Confession of Faith|Guanabara Confession of Faith,Guanabara Confession of Faith,1.0,1.0,1.0,True,correct
+dense,5711658e50c2381900b54ad8,"Other than warships, what ships typically required high speeds?",ocean liners,ocean liners,1.0,1.0,1.0,True,correct
+dense,57332f81d058e614000b5776,What campaign did the Communist regime initiate after WWII?,"""Bricks for Warsaw""|Bricks for Warsaw",anti-imperialist propaganda,0.0,0.0,1.0,False,retrieval_failure
+dense,572980f9af94a219006aa4d4,What is the name of one type of prime where p+1 or p-1 takes a certain shape?,primorial primes|Fermat|Sophie Germain,Sophie Germain primes,0.0,0.8,1.0,True,correct
+dense,572978f91d046914007794d3,What is the name of the Egyptian papyrus that suggests that they may have had knowledge of prime numbers?,the Rhind papyrus|Rhind|Egyptian fraction|Rhind papyrus,Rhind,1.0,1.0,1.0,True,correct
+dense,5737534ec3c5551400e51eab,"When forces are from the presence of differnet objects, what law gives symmetry?",Newton's Third|Newton's Third Law,Newton's Third Law,1.0,1.0,1.0,True,correct
+dense,572646655951b619008f6ec3,Ctenophores are less complex than what other group?,bilaterians,bilaterians,1.0,1.0,1.0,True,correct
+dense,5727311d5951b619008f86ac,Where did Jochi remain after Genghis Khan sent for his sons in the spring of 1223?,Khorasan,Khorasan,1.0,1.0,1.0,True,correct
+dense,572a07a86aef0514001551d5,Where are health and social problems most common?,among states in the US with larger income inequalities|countries with bigger income inequalities,in countries and states with higher inequality,0.0,0.4,1.0,True,reader_error
+dense,57273eecf1498d1400e8f51e,To which trading route did Genghis Khan bring a stable political climate?,the Silk Road|Silk Road,Silk Road,1.0,1.0,1.0,True,correct
+dense,5727e9523acd2414000def95,What philosophy of thought  addresses wealth inequality?,Neoclassical economics,utilitarian,0.0,0.0,1.0,False,retrieval_failure
+dense,573786b51c4567190057448d,How might gravity effects be observed differently according to Newton?,at larger distances.|at larger distances,Newton determined that the acceleration of the Moon around the Earth could be ascribed to the same force of gravity if the acceleration due to gravity decreased as an,0.0,0.0,1.0,True,reader_error
+dense,56e11c24e3433e1400422c1b,Where did he live while he was looking good?,New York City,Tomingaj,0.0,0.0,1.0,False,retrieval_failure
+dense,57266193dd62a815002e832d,In the layered model of the Earth there are seismic discontinuities in which layer? ,the mantle|mantle,the mantle below,0.0,0.667,1.0,True,correct
+dense,5733647e4776f419006609b2,What monument is in memory of the largest insurrection of WWII?,Warsaw Uprising Monument,Warsaw Uprising Monument,1.0,1.0,1.0,True,correct
+dense,5730b7ce069b5314008322c6,What caused the US public to condemn the occupation of the philippines?,a war erupted|war,a war erupted in the Philippines,0.0,0.667,1.0,True,correct
+dense,56e10d2dcd28a01900c674da,What did he hope to locate underground?,mineral deposits,a method of accurately determining the location of underground mineral deposits,0.0,0.364,1.0,True,reader_error
+dense,572687e1dd62a815002e8854,What's the name of Newcastle's speedway team?,Newcastle Diamonds,Newcastle Diamonds,1.0,1.0,1.0,True,correct
+dense,56d703d10d65d214001982d8,How many years had Thomas Davis played in the league when he broke his arm during the NFC Championship game?,11,11,1.0,1.0,1.0,True,correct
+dense,57294209af94a219006aa204,What reconstructions supported the 1999 paper's information?,"Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000|Jones et al. and Briffa reconstructions|temperatures increased on the basis of documentary evidence of Medieval vineyards in England",unanswerable,0.0,0.0,0.0,False,abstained
+dense,56f8cc399e9bad19000a0515,In contrast how were Catholic saints portrayed?,frail Catholic saints|frail,unanswerable,0.0,0.0,0.0,False,abstained
+dense,56bf48cc3aeaaa14008c95af,What color were the Bronco's uniforms in Super Bowl 50?,white|matching white jerseys,white,1.0,1.0,1.0,True,correct
+dense,56e1ded7cd28a01900c67bd6,What is an example of an NP-intermediate problem not known to exist in P or NP-complete? ,"graph isomorphism problem|the discrete logarithm problem|graph isomorphism problem, the discrete logarithm problem and the integer factorization problem",the discrete logarithm problem and the integer factorization problem,0.0,0.824,1.0,True,correct
+dense,5726c9b0dd62a815002e904a,Who led the Kievian Rus' troops against Subutai's Mongol army?,Mstislav the Bold of Halych and Mstislav III of Kiev,Mstislav the Bold of Halych and Mstislav III of Kiev,1.0,1.0,1.0,True,correct
+dense,570602fa52bb8914006897a0,Cities that anchor the regions are often the hub for what kind of activity?,economic|economic activity,economic,1.0,1.0,1.0,True,correct
+dense,572971af6aef051400154ede,What do chloroplasts use to fix carbon dioxide into sugar?,an enzyme called rubisco|enzyme called rubisco,an enzyme called rubisco,1.0,1.0,1.0,True,correct
+dense,56e1e9dfe3433e1400423200,Who are commonly associated with the algorithm typically considered the most effective with respect to finite polynomial hierarchy and graph isomorphism?,Laszlo Babai and Eugene Luks|Babai and Eugene Luks,Laszlo Babai and Eugene Luks,1.0,1.0,1.0,True,correct
+dense,5727fc37ff5b5019007d9a18,What effect does trade with poorer countries have on the workers in richer countries?,reduced wages,reduced wages,1.0,1.0,1.0,True,correct
+dense,571a49de4faf5e1900b8a94a,Oxygen is released in cellular respiration by?,photosynthesis,photosynthesis,1.0,1.0,1.0,False,correct
+dense,5726ce11f1498d1400e8ebc4,The National Art Library at the V&A is known by what other name?,Word and Image Department,Victoria and Albert Museum,0.0,0.25,1.0,False,retrieval_failure
+dense,5733dd4f4776f419006613ac,How did William Shirley feel about French advancement?,British colonists would not be safe as long as the French were present|British colonists would not be safe|forceful,stating that British colonists would not be safe as long as the French were present,0.0,0.923,1.0,True,correct
+dense,57296de03f37b3190047839b,What are more common in other plastids than chloroplasts?,Stromules,unanswerable,0.0,0.0,0.0,False,abstained
+dense,57337ea24776f41900660bd1,What was there a significant minority of in Warsaw?,Jewish,Jewish,1.0,1.0,1.0,True,correct
+dense,572953013f37b31900478250,What is the process of turning CO2 into organic molecules called?,the Calvin cycle|Calvin cycle,unanswerable,0.0,0.0,0.0,False,abstained
+dense,56e1127bcd28a01900c67549,Where was Tesla's property sent?,Belgrade,Belgrade,1.0,1.0,1.0,True,correct
+dense,56be53b8acb8001400a50314,Who was the NFL Commissioner in early 2012?,Roger Goodell|Goodell,Roger Goodell,1.0,1.0,1.0,True,correct
+dense,57106185b654c5140001f8de,What name was given to the plot to usurp power from the French House of Guise?,Amboise plot|Amboise|the Amboise plot,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5728ebcb3acd2414000e01dd,What third type of plea uses creative words?,creative plea|no contest,A plea of no contest,0.0,0.667,1.0,True,correct
+dense,573028fa04bcaa1900d7728a,When did the Democratic Republic of Afghanistan collapse?,1992,1992,1.0,1.0,1.0,True,correct
+dense,573027d6a23a5019007fcea1,What did the NIF try to unify Islamist opposition against?,American attack on Iraq|the American attack on Iraq,the American attack on Iraq in the 1991 Gulf War,0.0,0.667,1.0,True,correct
+dense,571a484210f8ca1400304fc0,How many atoms combine to form dioxygen?,two atoms|two,two,1.0,1.0,1.0,False,correct
+dense,57261f9f271a42140099d4ab,Scholars stated that there was already an existing settlement between 2 parties prior to which date?,1973,1973,1.0,1.0,1.0,True,correct
+dense,5729f06f1d04691400779675,Missing self desribes cells that only have small amounts of what cell-surface marker?,MHC I (major histocompatibility complex)|MHC I,MHC I,1.0,1.0,1.0,True,correct
+dense,572ffabf04bcaa1900d76fa3,"What, rather than Islamism, requires explanation?",non-political Islam|quietist/non-political Islam,quietist/non-political Islam,1.0,1.0,1.0,True,correct
+dense,5705fc3a52bb89140068976d,How frequent is snow in the Southwest of the state?,very rare,very rare,1.0,1.0,1.0,True,correct
+dense,5726c5a9f1498d1400e8eac7,What could justify restrictions on freedom of establishment?,"creditor protection, labour rights to participate in work, or the public interest in collecting taxes|Denmark's minimum capital law",a larger challenge to the legal system that permits those decisions to be taken,0.0,0.077,1.0,False,retrieval_failure
+dense,570d28bdb3d812140066d4a3,What political party is strongest in Melbourne's working class suburbs?,Australian Labor Party|Labor,Labor,1.0,1.0,1.0,True,correct
+dense,57296e43af94a219006aa3e6,Where is the chloroplast peripheral reticulum less commonly found?,"in some C3 angiosperms, and even some gymnosperms|C3 angiosperms|C3 angiosperms, and even some gymnosperms","C3 angiosperms, and even some gymnosperms",1.0,1.0,1.0,True,correct
+dense,57296a65af94a219006aa3c4,What makes DNA vulnerable to deamination?,when it is single stranded|replication forks form,single stranded,0.0,0.571,1.0,True,correct
+dense,5727aa413acd2414000de921,What individual is the school named after?,John Harvard,unanswerable,0.0,0.0,0.0,False,abstained
+dense,56d6f3500d65d21400198290,How many interceptions are the Panthers defense credited with in 2015?,24,24,1.0,1.0,1.0,True,correct
+dense,5726bf325951b619008f7cfd,Approximately how many works of art are included in the Far Eastern collections?,"more than 70,000|70,000",unanswerable,0.0,0.0,0.0,False,abstained
+dense,57376828c3c5551400e51eba,What physical quantities do not have direction?,denoted scalar quantities|scalar quantities,unanswerable,0.0,0.0,0.0,False,abstained
+dense,56e126dae3433e1400422c7e,How many types of science fiction have been impacted by Tesla?,several,several,1.0,1.0,1.0,True,correct
+dense,572885c44b864d1900164a7a,Where was the Central Secretariat based?,Khanbaliq,Beijing,0.0,0.0,1.0,True,reader_error
+dense,57284e9fff5b5019007da153,The university's center in Beijing is located next to what school's campus?,Renmin University,Renmin University,1.0,1.0,1.0,True,correct
+dense,571c879bdd7acb1400e4c0ef,What type of combustion does the slow reaction of triplet oxygen prevent?,spontaneous|spontaneous combustion,spontaneous combustion,1.0,1.0,1.0,True,correct
+dense,5733834ed058e614000b5c29,How many companies were listed on the WSE on August 2009?,374,374,1.0,1.0,1.0,True,correct
+dense,57275573708984140094dc47,"Since January 2012, all ABC programming has been presented in what format?",HD,unanswerable,0.0,0.0,0.0,False,abstained
+dense,573166ede6313a140071cef4,What river runs through Warsaw?,Vistula River|Vistula,Vistula River,1.0,1.0,1.0,True,correct
+dense,57299021af94a219006aa50f,Which theorem states that every large even integer can be written as a prime summed with a semiprime?,Chen's theorem|Chen's,Chen's theorem,1.0,1.0,1.0,True,correct
+dense,57283db6ff5b5019007d9fc0,In what year will the Barack Obama Presidential Center be finished?,2020,2020,1.0,1.0,1.0,True,correct
+dense,5729e2b76aef0514001550d0,How did the education during the high school education movement differ from the subsequent high school education?,designed to equip students with necessary skill sets to be able to perform at work,"there was an increase in skilled workers, which led to a decrease in the price of skilled labor",0.0,0.067,1.0,True,reader_error
+dense,57274e6a5951b619008f87f4,"On December 22nd 2009, ABC reached an agreement with Apple to make ABC shows available on what service?",iTunes,iTunes,1.0,1.0,1.0,True,correct
+dense,57337ddc4776f41900660bbc,What animals does the Vistula river's ecosystem include?,"otter, beaver and hundreds of bird species|otter, beaver and hundreds of bird species.","otter, beaver and hundreds of bird species",1.0,1.0,1.0,True,correct
+dense,57284456ff5b5019007da060,What was the name given to the undergraduate college's liberal-arts curriculum?,the Common Core|Common Core,Common Core,1.0,1.0,1.0,False,correct
+dense,572a06866aef0514001551c2,How many developed countries did British researchers use to gather statistics from?,23,23,1.0,1.0,1.0,True,correct
+dense,5705f09e75f01819005e77a4,"Other than land laws, what else were the Californios dissatisfied with?",inequitable taxes,taxes,0.0,0.667,1.0,True,correct
+dense,572976183f37b31900478431,What is an alternate way to make starch?,glucose monomers in the chloroplast can be linked together|glucose monomers|glucose monomers in the chloroplast,glucose monomers in the chloroplast,1.0,1.0,1.0,True,correct
+dense,56f82b25a6d7ea1400e17458,What did Luther explain about acquiring God's grace?,"cannot be earned|All humans are sinners by nature, he explained, and God's grace (which cannot be earned) alone can make them just.","salvation or redemption is a gift of God's grace, attainable only through faith in Jesus as the Messiah",0.0,0.111,1.0,True,reader_error
+dense,56e10b6ee3433e1400422b25,"For what invention was U.S. Patent 1,655,114 granted?",VTOL aircraft|a biplane capable of taking off vertically,"a biplane capable of taking off vertically (VTOL aircraft) and then be ""gradually tilted through manipulation of the elevator devices",0.0,0.5,1.0,True,correct
+dense,571cd88ddd7acb1400e4c18d,What event would necessitate airline passengers to need a supplemental supply of oxygen? ,cabin depressurization|depressurization,cabin depressurization,1.0,1.0,1.0,True,correct
+dense,56e75e4500c9c71400d7702e,"What country has a problem with classroom discipline, even though scores on tests are high?",Japan,Japan,1.0,1.0,1.0,True,correct
+dense,5729f0db6aef051400155129,How many reptiles have been discovered in the Amazon region?,378,378,1.0,1.0,1.0,True,correct
+dense,57284142ff5b5019007da00a,Who donated property to the University of Chicago?,Marshall Field,John D. Rockefeller,0.0,0.0,1.0,True,reader_error
+dense,571098f8a58dae1900cd6ab3,What style of lace is erroneously believed by some to have Huguenot influence?,'Bucks Point'|Bucks Point,Mechlin lace,0.0,0.0,1.0,True,reader_error
+dense,5726e313f1498d1400e8eeb6,What are some advantages of hospital pharmacies?,"Hospital pharmacies usually stock a larger range of medications, including more specialized medications|more specialized medications|stock a larger range of medications, including more specialized medications","a larger range of medications, including more specialized medications, than would be feasible in the community setting",0.0,0.667,1.0,True,correct
+dense,572a058aaf94a219006aa752,What is the active form of vitamin D known as?,calcitriol|steroid hormone calcitriol,calcitriol,1.0,1.0,1.0,True,correct
+dense,57268731f1498d1400e8e2e6,What famous musician starred in Stormy Monday?,Sting,"Tommy Lee Jones, Melanie Griffith, Sting and Sean Bean",0.0,0.2,1.0,True,reader_error
+dense,5705eccb52bb8914006896b9,Other than the desert city why do many locals and tourists frequent southern California?,beaches|for its popular beaches,popular beaches,0.0,0.667,1.0,True,correct
+dense,5729f5a03f37b31900478609,What kind of human T cells respond to common molecules produced by microbes?,Vγ9/Vδ2 T cells|Vγ9/Vδ2,helper T cells and regulatory T cells,0.0,0.4,1.0,False,retrieval_failure
+dense,57286ab72ca10214002da322,What prohibition agent was also an alumni at the university?,Eliot Ness,unanswerable,0.0,0.0,0.0,False,abstained
+dense,57274046dd62a815002e9a16,What do those in the field do to ensure a positive outcome?,make detailed plans and maintain careful oversight|make detailed plans and maintain careful oversight during the project,Policies aiming at controlling unemployment and in particular at reducing its inequality-associated effects support economic growth,0.0,0.087,1.0,False,retrieval_failure
+dense,57265ceddd62a815002e82b8,By which year did full sized American cars shrink to be smaller?,1979,1979,1.0,1.0,1.0,True,correct
+dense,57273f27dd62a815002e9a0b,There are other categories for what?,"construction service firms (e.g., engineering, architecture) and construction managers|service firms","construction service firms (e.g., engineering, architecture) and construction managers (firms engaged in managing construction projects without assuming direct financial responsibility for completion",0.0,0.581,1.0,True,correct
+dense,56e20a3ae3433e140042324e,"How many combinatory and graph theoretical problems, formerly believed to be plagued by intractability, did Karp's paper address?",21,21,1.0,1.0,1.0,True,correct
+dense,5729e500af94a219006aa6b7,"After the Oligocene period, under what period did the amazon rainforest begin to expand?",Middle Miocene,Middle Miocene,1.0,1.0,1.0,True,correct
+dense,5733a45d4776f41900660f26,When is the oldest armed seal of Warsaw from?,1390,1390,1.0,1.0,1.0,True,correct
+dense,5730b6592461fd1900a9cfd1,In which continent besides Asia were major gains made by the British Empire in the late 19th century?,Middle East|the Middle East|Africa|Middle East.,Africa,1.0,1.0,1.0,True,correct
+dense,57308f6b8ab72b1400f9c581,Early Western texts referencing the East describe the people as being what?,irrational and backward|them|as irrational and backward,irrational and backward in opposition to the rational and progressive West,0.0,0.462,1.0,True,reader_error
+dense,56beb7953aeaaa14008c92ac,How many points did the Broncos score in the last three minutes of the game versus Pittsburgh?,11,11,1.0,1.0,1.0,True,correct
+dense,57283d173acd2414000df793,What basin was formed when the Andes Mountains rose?,the Solimões Basin|Solimões Basin,Solimes Basin,0.0,0.5,0.5,True,correct
+dense,56e777e500c9c71400d77177,What language is used to educate in Wales?,Welsh,Welsh,1.0,1.0,1.0,True,correct
+dense,57275cb3f1498d1400e8f6dc,What cable provider did ABC reach an agreement with in 1993 to carry it's owned-and-operated stations in ABC O&O markets?,Time Warner Cable,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5725d61038643c19005acdd5,"In what year were the Distinguished Service Medals awarded to Grissom, White, and Chaffee?",1969,1969,1.0,1.0,1.0,True,correct
+dense,5730cb0fb7151e1900c0154c,Clergy are members of what group rather than of any local congregation?,their Annual Conference|Annual Conference,annual conference,1.0,1.0,1.0,False,correct
+dense,56bec0353aeaaa14008c934e,"The ""50"" given to the Super Bowl winner is plated with how many karats of gold?",18,18,1.0,1.0,1.0,True,correct
+dense,56de0ed14396321400ee257b,What kind of bureaucracy did the Normans institute?,meritocratic,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5726f4a0708984140094d6ea,How many paintings did John Sheeshanks give to the museum?,233,233,1.0,1.0,1.0,True,correct
+dense,572847dd4b864d19001648bd,What well-known archeologist believed the Amazon didn't have many inhabitants?,Betty Meggers,Betty Meggers,1.0,1.0,1.0,True,correct
+dense,56d9b5ffdc89441400fdb721,"According to the text, how much money did the Host Committee raise?",over $40 million|$40 million,over $40 million,1.0,1.0,1.0,True,correct
+dense,57303048947a6a140053d258,What was the U.S. Information Agency charged with doing during the Cold War?,undermining the communist ideology,undermining the communist ideology,1.0,1.0,1.0,True,correct
+dense,56f81537aef2371900625db7,When did Pope Leo X  excommunicate Luther? ,3 January 1521,3 January 1521,1.0,1.0,1.0,True,correct
+dense,56f8c0cd9b226e1400dd0f37,Who found that Protestants voted for Nazis more than Catholics?,Richard (Dick) Geary|Geary,Professor Richard (Dick) Geary,0.0,0.857,1.0,True,correct
+dense,572666d9dd62a815002e83b7,What was the name of the King of the Scots?,William the Lion,David I,0.0,0.0,1.0,False,retrieval_failure
+dense,5729d51d3f37b31900478593,"In a market economy, what is inequality a reflection of?",productivity gap between highly-paid professions and lower-paid professions|productivity gap,productivity gap between highly-paid professions and lower-paid professions,1.0,1.0,1.0,True,correct
+dense,57296e43af94a219006aa3e5,Where is the chloroplast peripheral reticulum usually found?,"in the chloroplasts of C4 plants|in the chloroplasts of C4 plants,|chloroplasts of C4 plants",in the chloroplasts of C4 plants,1.0,1.0,1.0,True,correct
+dense,5725bad5271a42140099d0bd,When did Syria and Egypt launch a surprise attack on Israel?,"On October 6, 1973|October 6, 1973",on Yom Kippur,0.0,0.286,1.0,True,reader_error
+dense,572648e8dd62a815002e8076,What are the hairs on ctenophores called?,cilia,cilia,1.0,1.0,1.0,True,correct
+dense,572f58d9a23a5019007fc57f,What does Obersee mean?,"upper lake|(""upper lake""",unanswerable,0.0,0.0,0.0,False,abstained
+dense,56df9e2838dc4217001520f6,In what year was Nikola Tesla born? ,1856,1856,1.0,1.0,1.0,True,correct
+dense,5725f39638643c19005acefa,Which company was tasked with trying to restore the original tapes?,Lowry Digital|CBS,Lowry Digital,1.0,1.0,1.0,True,correct
+dense,56d9c92bdc89441400fdb80e,Who did Newton get a pass to in the Panther starting plays of Super Bowl 50?,Ted Ginn Jr.|Ted Ginn Jr,Ted Ginn Jr.,1.0,1.0,1.0,True,correct
+dense,5725ceb989a1e219009abf0e,For about how long would the extended LM allow a surface stay on the moon?,3 days|3 days.|over 3 days,3 days,1.0,1.0,1.0,True,correct
+dense,57273a465951b619008f86ff,What is the process of constructing a building or infrastructure?,Construction,Construction,1.0,1.0,1.0,True,correct
+dense,57287fec4b864d1900164a3d,Which religion did Kublai prefer?,"Buddhism, especially the Tibetan variants|Buddhism",Confucian,0.0,0.0,1.0,False,retrieval_failure
+dense,572813b52ca10214002d9d6c,Who was the first person to play the Master?,Roger Delgado,Roger Delgado,1.0,1.0,1.0,True,correct
+dense,5728303e4b864d19001646ad,What type of lenses were needed to see the 3D effects in Dimension in Time?,glasses with one darkened lens|one darkened lens,unanswerable,0.0,0.0,0.0,True,abstained
+dense,5728349dff5b5019007d9f02,How many species of trees can be found in the Amazon rainforest?,"16,000","16,000",1.0,1.0,1.0,True,correct
+dense,5730aa52069b531400832220,Where did France win a war in the 1950's,Algeria,Algeria,1.0,1.0,1.0,True,correct
+dense,5728827b2ca10214002da42e,When did the Il-khanate experiment with paper money?,1294,1294,1.0,1.0,1.0,True,correct
+dense,5727448b5951b619008f87a2,When did Sunday Night Football premiere on NBC?,2006,2006,1.0,1.0,1.0,True,correct
+dense,5727cff1ff5b5019007d95c5,How great were the losses suffered in the the financial crisis of 2008-09 to Harvard endowment?,30% loss|$12 billion,30% loss,1.0,1.0,1.0,True,correct
+dense,56e1239acd28a01900c67642,When did he talk about his thoughts on gender?,1926,1926,1.0,1.0,1.0,True,correct
+dense,5727213c708984140094da35,After the Peterloo massacre what poet wrote The Massacre of Anarchy?,Percy Shelley,Percy Shelley,1.0,1.0,1.0,True,correct
+dense,572975511d046914007794a8,In what process are electrons recycled?,cyclic photophosphorylation,cyclic photophosphorylation,1.0,1.0,1.0,True,correct
+dense,56d6f1190d65d21400198272,What seed was the Carolina Panthers?,number one|one,one of only six teams to have acquired a 15–1 record,0.0,0.182,1.0,True,reader_error
+dense,56de3f784396321400ee26fa,What ruined Richard's plans to reach Acre?,a storm,"Isaac surrendered and was confined with silver chains, because Richard had promised that he would not place him in irons",0.0,0.0,1.0,False,retrieval_failure
+dense,57283d173acd2414000df790,Where did water to the east of the Amazon drainage basin flow towards?,the Atlantic|Atlantic,Atlantic,1.0,1.0,1.0,True,correct
+dense,56e0d402231d4119001ac3fd,Where did Tesla work in Budapest?,a telegraph company|the Budapest Telephone Exchange|Budapest Telephone Exchange,Budapest Telephone Exchange,1.0,1.0,1.0,True,correct
+dense,57291a7b1d04691400779042,How did this effect the producer prices?,", helped to increase local producer prices by 20–25%|increase local producer prices by 20–25%|increase","Saudi Arabia, trying to recover market share, increased production, pushing prices down, shrinking or eliminating profits for high-cost producers",0.0,0.148,1.0,False,retrieval_failure
+dense,5726642f5951b619008f7158,How many miles from the north Sea is Newcastle?,8.5 mi,8.5 mi,1.0,1.0,1.0,True,correct
+dense,572957361d046914007792cf,What are chloroplasts descended from?,Cyanobacteria,cyanobacteria,1.0,1.0,1.0,False,correct
+dense,572f7b33947a6a140053c9a2,"If two thirds of the Rhine flows through the Maas, where doe the other one third flow through?",Pannerdens Kanaal|the Pannerdens Kanaal,unanswerable,0.0,0.0,0.0,False,abstained
+dense,572fd73e947a6a140053cd34,What does the First Minister deliver at the beginning of each parliamentary year?,legislative programme for the forthcoming year|a statement|a statement to the chamber setting out the Government's legislative programme for the forthcoming year,a statement to the chamber setting out the Government's legislative programme for the forthcoming year,1.0,1.0,1.0,True,correct
+dense,5725e36f89a1e219009ac03c,What day did the Apollo 11 crew return to Earth?,July 24|July 24.,July 24,1.0,1.0,1.0,True,correct
+dense,57299a6f6aef051400155018,What does it mean for a knot to be considered indecomposable?,it cannot be written as the knot sum of two nontrivial knots|cannot be written as the knot sum of two nontrivial knots,it cannot be written as the knot sum of two nontrivial knots,1.0,1.0,1.0,True,correct
+dense,56e08a1f7aa994140058e5da,How old was tesla when he became a US citizen?,35,35,1.0,1.0,1.0,True,correct
+dense,572fd6aa04bcaa1900d76da0,"What month, every four years, are the ordinary general elections held on?",May,May,1.0,1.0,1.0,True,correct
+dense,572a12381d0469140077972f,When was a study conducted of Swedish counties?,between 1960 and 2000,unanswerable,0.0,0.0,0.0,False,abstained
+dense,5725c337271a42140099d164,What are the little tentacles that cydippids have called?,tentilla,tentilla,1.0,1.0,1.0,True,correct
+dense,5725d34089a1e219009abf51,What did Distributed Adaptive Message Block Switching do,"provide a fault-tolerant, efficient routing method for telecommunication messages|fault-tolerant, efficient routing method","provide a fault-tolerant, efficient routing method for telecommunication messages",1.0,1.0,1.0,True,correct
+dense,57109180a58dae1900cd6a44,The French church in Portarlington was built when?,1696,1696,1.0,1.0,1.0,True,correct
+dense,572fd264b2c2fd14005684a9,Who does the Presiding Officer submit the final bill to?,the Monarch|Monarch,the whole Parliament,0.0,0.0,1.0,False,retrieval_failure
+dense,57268294708984140094c87a,Which cultures are represented in the V&A's collections?,"Europe, North America, Asia and North Africa","Europe, North America, Asia and North Africa",1.0,1.0,1.0,True,correct
+dense,572879574b864d1900164a16,"What religion did the Yuan discourage, to support Buddhism?",Taoism,Taoism,1.0,1.0,1.0,True,correct
+dense,57379ed81c456719005744d8,What is the final effect of adding more and more idea strings to a load?,conservation of mechanical energy|the tension force on a load can be multiplied|tension force on a load can be multiplied,conservation of mechanical energy,1.0,1.0,1.0,True,correct
+dense,56bebde53aeaaa14008c9338,In what city is SAP Center located?,San Jose|San Jose.,unanswerable,0.0,0.0,0.0,False,abstained
+dense,57296f85af94a219006aa406,What do pyrenoids store?,starch,starch,1.0,1.0,1.0,True,correct
+dense,56e100b6cd28a01900c67406,When did Astor provide the money?,1899|In 1899,1899,1.0,1.0,1.0,True,correct
+dense,5727478cf1498d1400e8f59b,What is another term used for year 13?,upper sixth,upper sixth,1.0,1.0,1.0,True,correct
+dense,56e76b8337bdd419002c3f82,Which study showed double the rate of anxiety?,2012|2012 study,A 2012 study,1.0,1.0,1.0,True,correct
+dense,571c91c8dd7acb1400e4c10e,For what purpose is oxygen used by animal life?,cellular respiration|in cellular respiration,cellular respiration,1.0,1.0,1.0,True,correct
+dense,57265bdfdd62a815002e82a0,By which year did the American cars mpg start to improve?,1985,1985,1.0,1.0,1.0,True,correct
+dense,57290d811d04691400778fd2,"Who called themselves the ""People's President""?",Odinga,unanswerable,0.0,0.0,0.0,False,abstained
+dense,56d9c660dc89441400fdb7e7,Which retired ref disagreed with the outcome of the challenge of a incomplete pass?,Mike Carey|Carey,Mike Carey,1.0,1.0,1.0,True,correct
+dense,56f8ac579e9bad19000a02bd,What did this affair cause to Luther's reputation?,lasting damage|caused lasting damage,scandal which ensued from the bigamy of the Philip of Hesse incident,0.0,0.0,1.0,False,retrieval_failure
+dense,5733f8dc4776f419006615f9,Who won the battle of Lake George?,"inconclusively, with both sides withdrawing from the field|The battle ended inconclusively|ended inconclusively|both sides withdrawing from the field",Fort Edward,0.0,0.0,1.0,True,reader_error
+dense,57273799f1498d1400e8f4c1,When did Paul Rand's iconic ABC logo first debut?,1963–64 season|1962,1963–64 season,1.0,1.0,1.0,True,correct
+dense,5727504b5951b619008f881d,When did the FCC begin imposing fin-syn rules?,1970,1970,1.0,1.0,1.0,False,correct
+dense,57273a465951b619008f8703,Construction takes place on location for who?,a known client|client|known client,a known client,1.0,1.0,1.0,True,correct
+dense,5726dd71f1498d1400e8eddc,The largest objects in the V&A ceramics and glass collection were produced in which countries?,Germany and Switzerland,Germany and Switzerland,1.0,1.0,1.0,True,correct
+dense,56d71d150d65d2140019836f,How many will the host committee dedicate to local charities?,25 percent|25 percent of all money|25,25 percent,1.0,1.0,1.0,True,correct
+dense,56de40da4396321400ee270a,Who led Richard's troops when Cyprus was conquered?,Guy de Lusignan,Guy de Lusignan,1.0,1.0,1.0,True,correct
+hybrid,57295b5b1d04691400779316,Why aren't some forms of Hæmatococcus pluvialis green?,accessory pigments that override the chlorophylls' green colors|accessory pigments,accessory pigments that override the chlorophylls' green colors,1.0,1.0,1.0,True,correct
+hybrid,5729f06f1d04691400779674,Natural killer cells recognize cells that should be targeted by a condition known as what?,missing self,"""missing self.""",1.0,1.0,1.0,True,correct
+hybrid,57340549d058e614000b67de,How successful was the French revised efforts?,"The invasion failed both militarily and politically, as Pitt again planned significant campaigns against New France|failed|invasion failed|The invasion failed both militarily and politically",varying degrees of success,0.0,0.0,1.0,False,retrieval_failure
+hybrid,5729a26d6aef05140015505a,What happens to the norm when a number is multiplied by p?,norm gets smaller|gets smaller,gets smaller,1.0,1.0,1.0,True,correct
+hybrid,5725ff8238643c19005acf4a,Where is the Santa Fe Railroad Depot located?,Downtown Fresno,Downtown Fresno,1.0,1.0,1.0,True,correct
+hybrid,5728455bff5b5019007da079,How much dust is blown out of the Sahara each year?,182 million tons,182 million tons,1.0,1.0,1.0,True,correct
+hybrid,57266ab3dd62a815002e8435,Who was Cromwell's allies?,the Scots,the Scots,1.0,1.0,1.0,True,correct
+hybrid,5726d993f1498d1400e8ed16,Which Ancient Roman monument is replicated in full-scale in the Cast Courts?,Trajan's Column|sculpture wing,Trajan's Column,1.0,1.0,1.0,True,correct
+hybrid,57332442d058e614000b5722,Who was Warsz?,12th/13th-century nobleman|shortened form of the masculine name of Slavic origin Warcisław|nobleman,a 12th/13th-century nobleman who owned a village located at the modern-day site of Mariensztat neighbourhood,0.0,0.286,1.0,True,reader_error
+hybrid,56bea9923aeaaa14008c91ba,What does AFC stand for?,American Football Conference,Super Bowl XLIX,0.0,0.0,1.0,False,retrieval_failure
+hybrid,572ff4ca04bcaa1900d76f25,Where does two thirds of the Rhine flow outside of Germany?,Waal|through the Waal,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,56de4c324396321400ee27ac,What is Norman art's most well known piece?,Bayeux Tapestry|the Bayeux Tapestry,Bayeux Tapestry,1.0,1.0,1.0,True,correct
+hybrid,56de15dbcffd8e1900b4b5ca,To where did Ethelred flee?,Normandy,Normandy,1.0,1.0,1.0,True,correct
+hybrid,5729de24af94a219006aa68c,What motivation is opportunity-based entrepreneurship driven by?,"achievement-oriented|achievement-oriented motivations (""pull"")|achievement-oriented motivations",achievement-oriented motivations,1.0,1.0,1.0,True,correct
+hybrid,5706155352bb891400689896,What is rugby rapidly becoming with high schools?,an official school sport|an official school|official school sport,an official school sport,1.0,1.0,1.0,True,correct
+hybrid,56d98a59dc89441400fdb52b,Who did the Panthers beat to become the NFC champs?,Arizona Cardinals|the Arizona Cardinals,Arizona Cardinals,1.0,1.0,1.0,True,correct
+hybrid,56f8b2499b226e1400dd0e3b,What did Luther speak out about in Saxony?,the Jews|Jews,unanswerable,0.0,0.0,0.0,True,abstained
+hybrid,57112686b654c5140001fbd7,What types of engines are steam engines?,external combustion|external combustion engines,reciprocating (piston) steam engines,0.0,0.286,1.0,False,retrieval_failure
+hybrid,57277585708984140094de2d,Which network regained the ratings lead in America in 1984?,NBC,NBC,1.0,1.0,1.0,True,correct
+hybrid,5725edfe38643c19005acea1,The west side of Fresno is the center of which ethnic community?,African-American,African-American,1.0,1.0,1.0,True,correct
+hybrid,5737898f1c45671900574496,What planet did astrophysisist predict to explain the problems with Mercury?,Vulcan,Vulcan,1.0,1.0,1.0,True,correct
+hybrid,56f8ce779b226e1400dd103f,When is Luther commemorated by the Church of England?,31 October,31 October,1.0,1.0,1.0,True,correct
+hybrid,5725dd1689a1e219009abfe3,What was found to be at fault for the fire in the cabin on Apollo 1 regarding the CM design?,"deficiencies|workmanship and quality control|deficiencies existed in Command Module design, workmanship and quality control|""deficiencies existed in Command Module design, workmanship and quality control.""",unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,5728fb002ca10214002dab6e,The flushing action of what expels pathogens from the eyes?,tears,tears and urine,0.0,0.5,1.0,True,correct
+hybrid,5737821cc3c5551400e51f1a,In what century was quantum mechanics made? ,20th|the 20th century,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,571090abb654c5140001f996,What house was the site of a weaving school in Canterbury?,The Weavers,The Weavers,1.0,1.0,1.0,True,correct
+hybrid,57264cac708984140094c1b7,How was scarcity managed in many countries?,rationing,rationing,1.0,1.0,1.0,True,correct
+hybrid,5725c071271a42140099d12a,How long ago was it when the water broke through the Purus Arch?,Within the last 5–10 million years|last 5–10 million years,Within the last 5–10 million years,1.0,1.0,1.0,True,correct
+hybrid,57283db6ff5b5019007d9fbd,Who helped develop the first man-made self-sustaining nuclear reaction?,Chicago's physics department,Chicago's physics department,1.0,1.0,1.0,True,correct
+hybrid,56e1097dcd28a01900c67491,What was the rumored reason Edison and Tesla were not awarded the prize?,Tesla and/or Edison had refused the prize,animosity toward each other,0.0,0.0,1.0,True,reader_error
+hybrid,56f8989f9e9bad19000a01a5,How did Luther view the Ottoman Turks?,as a scourge|scourge|argued against resisting,"as a scourge sent to punish Christians by God, as agents of the Biblical apocalypse that would destroy the anti",0.0,0.211,0.9,True,hallucination
+hybrid,5730005db2c2fd1400568707,Where did Maududi's books place Islam?,in a modern context|a modern context|modern context,in a modern context,1.0,1.0,1.0,True,correct
+hybrid,56e1c7e2cd28a01900c67b74,What is the foundation for separation results within complexity classes?,time and space hierarchy theorems|The time and space hierarchy theorems,time and space hierarchy theorems,1.0,1.0,1.0,True,correct
+hybrid,5711623e50c2381900b54abc,"In an adjustable spring-loaded valve, what needs to be broken to allow an operator to tamper with it?",seal|a seal,seal,1.0,1.0,1.0,True,correct
+hybrid,57263cfcec44d21400f3dc90,This type of system is known as ,a plug-n-play system|plug-n-play,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,57273d8bf1498d1400e8f500,Infrastructure is often called what?,"heavy/highway, heavy civil or heavy engineering","heavy/highway, heavy civil or heavy engineering",1.0,1.0,1.0,True,correct
+hybrid,56e127bccd28a01900c6765f,How many other important people sent letters?,more than 70,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,56e0d6367aa994140058e773,How much did Tesla say Edison offered him to redesign his motor and generators?,fifty thousand dollars,fifty thousand dollars,1.0,1.0,1.0,True,correct
+hybrid,5729645b3f37b31900478321,What do apicoplasts synthesize?,"fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters","fatty acids, isopentenyl pyrophosphate, iron-sulfur clusters, and carry out part of the heme",0.0,0.667,1.0,True,correct
+hybrid,56e76de800c9c71400d77125,What is tertiary education?,universities and/or TAFE colleges,universities and/or TAFE colleges,1.0,1.0,1.0,True,correct
+hybrid,572fff45947a6a140053cf29,"What covered Scandinavia, the Baltics, Scotland, and the Alps in the last Ice Age?",ice-sheets,ice-sheets,1.0,1.0,1.0,True,correct
+hybrid,5725e44238643c19005ace36,Which lunar probe was near the Apollo 12 crew's landing site?,Surveyor 3,Surveyor 3,1.0,1.0,1.0,True,correct
+hybrid,572883153acd2414000dfa71,Who were the Semuren?,allied groups from Central Asia and the western end of the empire|various allied groups from Central Asia and the western end of the empire|various allied groups,various allied groups from Central Asia and the western end of the empire,1.0,1.0,1.0,True,correct
+hybrid,5726c61ff1498d1400e8eae3,How did Genghis Khan observed the surrender terms after Samarkand fell?,reneged|executed every soldier,executed every soldier that had taken arms against him at Samarkand,0.0,0.429,1.0,True,reader_error
+hybrid,572810ec2ca10214002d9d07,"Soon after gaining Florida, what did the English do?",constructed the King's Road,constructed the King's Road connecting St. Augustine to Georgia,0.0,0.545,1.0,True,correct
+hybrid,570d4606b3d812140066d61d,To where is most of the abalone and lobster caught in Victorian waters shipped?,Asia,Asia,1.0,1.0,1.0,True,correct
+hybrid,571095a8a58dae1900cd6a7a,By what document did the Huguenots confess their faith to the Portuguese in Brazil?,the Guanabara Confession of Faith|Guanabara Confession of Faith,Guanabara Confession of Faith,1.0,1.0,1.0,True,correct
+hybrid,5711658e50c2381900b54ad8,"Other than warships, what ships typically required high speeds?",ocean liners,ocean liners,1.0,1.0,1.0,True,correct
+hybrid,57332f81d058e614000b5776,What campaign did the Communist regime initiate after WWII?,"""Bricks for Warsaw""|Bricks for Warsaw",Bricks for Warsaw,1.0,1.0,1.0,True,correct
+hybrid,572980f9af94a219006aa4d4,What is the name of one type of prime where p+1 or p-1 takes a certain shape?,primorial primes|Fermat|Sophie Germain,Sophie Germain primes,0.0,0.8,1.0,True,correct
+hybrid,572978f91d046914007794d3,What is the name of the Egyptian papyrus that suggests that they may have had knowledge of prime numbers?,the Rhind papyrus|Rhind|Egyptian fraction|Rhind papyrus,Rhind,1.0,1.0,1.0,True,correct
+hybrid,5737534ec3c5551400e51eab,"When forces are from the presence of differnet objects, what law gives symmetry?",Newton's Third|Newton's Third Law,Newton's Third Law,1.0,1.0,1.0,True,correct
+hybrid,572646655951b619008f6ec3,Ctenophores are less complex than what other group?,bilaterians,bilaterians,1.0,1.0,1.0,True,correct
+hybrid,5727311d5951b619008f86ac,Where did Jochi remain after Genghis Khan sent for his sons in the spring of 1223?,Khorasan,Khorasan,1.0,1.0,1.0,True,correct
+hybrid,572a07a86aef0514001551d5,Where are health and social problems most common?,among states in the US with larger income inequalities|countries with bigger income inequalities,in countries with bigger income inequalities,0.0,0.909,1.0,True,correct
+hybrid,57273eecf1498d1400e8f51e,To which trading route did Genghis Khan bring a stable political climate?,the Silk Road|Silk Road,Silk Road,1.0,1.0,1.0,True,correct
+hybrid,5727e9523acd2414000def95,What philosophy of thought  addresses wealth inequality?,Neoclassical economics,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,573786b51c4567190057448d,How might gravity effects be observed differently according to Newton?,at larger distances.|at larger distances,Newton determined that the acceleration of the Moon around the Earth could be ascribed to the same force of gravity if the acceleration due to gravity decreased as an,0.0,0.0,1.0,True,reader_error
+hybrid,56e11c24e3433e1400422c1b,Where did he live while he was looking good?,New York City,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,57266193dd62a815002e832d,In the layered model of the Earth there are seismic discontinuities in which layer? ,the mantle|mantle,the mantle below,0.0,0.667,1.0,True,correct
+hybrid,5733647e4776f419006609b2,What monument is in memory of the largest insurrection of WWII?,Warsaw Uprising Monument,Warsaw Uprising Monument,1.0,1.0,1.0,True,correct
+hybrid,5730b7ce069b5314008322c6,What caused the US public to condemn the occupation of the philippines?,a war erupted|war,a war erupted in the Philippines,0.0,0.667,1.0,True,correct
+hybrid,56e10d2dcd28a01900c674da,What did he hope to locate underground?,mineral deposits,what is believed to be Genghis Khan's palace in rural Mongolia,0.0,0.0,1.0,True,reader_error
+hybrid,572687e1dd62a815002e8854,What's the name of Newcastle's speedway team?,Newcastle Diamonds,Newcastle Diamonds,1.0,1.0,1.0,True,correct
+hybrid,56d703d10d65d214001982d8,How many years had Thomas Davis played in the league when he broke his arm during the NFC Championship game?,11,11,1.0,1.0,1.0,True,correct
+hybrid,57294209af94a219006aa204,What reconstructions supported the 1999 paper's information?,"Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000|Jones et al. and Briffa reconstructions|temperatures increased on the basis of documentary evidence of Medieval vineyards in England","Jones et al. 1998, Pollack, Huang & Shen 1998, Crowley & Lowery 2000 and Briffa 2000",1.0,1.0,1.0,True,correct
+hybrid,56f8cc399e9bad19000a0515,In contrast how were Catholic saints portrayed?,frail Catholic saints|frail,unanswerable,0.0,0.0,0.0,True,abstained
+hybrid,56bf48cc3aeaaa14008c95af,What color were the Bronco's uniforms in Super Bowl 50?,white|matching white jerseys,white,1.0,1.0,1.0,True,correct
+hybrid,56e1ded7cd28a01900c67bd6,What is an example of an NP-intermediate problem not known to exist in P or NP-complete? ,"graph isomorphism problem|the discrete logarithm problem|graph isomorphism problem, the discrete logarithm problem and the integer factorization problem",the discrete logarithm problem and the integer factorization problem,0.0,0.824,1.0,True,correct
+hybrid,5726c9b0dd62a815002e904a,Who led the Kievian Rus' troops against Subutai's Mongol army?,Mstislav the Bold of Halych and Mstislav III of Kiev,Mstislav the Bold of Halych and Mstislav III of Kiev,1.0,1.0,1.0,True,correct
+hybrid,570602fa52bb8914006897a0,Cities that anchor the regions are often the hub for what kind of activity?,economic|economic activity,economic,1.0,1.0,1.0,True,correct
+hybrid,572971af6aef051400154ede,What do chloroplasts use to fix carbon dioxide into sugar?,an enzyme called rubisco|enzyme called rubisco,an enzyme called rubisco,1.0,1.0,1.0,True,correct
+hybrid,56e1e9dfe3433e1400423200,Who are commonly associated with the algorithm typically considered the most effective with respect to finite polynomial hierarchy and graph isomorphism?,Laszlo Babai and Eugene Luks|Babai and Eugene Luks,Laszlo Babai and Eugene Luks,1.0,1.0,1.0,True,correct
+hybrid,5727fc37ff5b5019007d9a18,What effect does trade with poorer countries have on the workers in richer countries?,reduced wages,reduced wages,1.0,1.0,1.0,True,correct
+hybrid,571a49de4faf5e1900b8a94a,Oxygen is released in cellular respiration by?,photosynthesis,photosynthesis,1.0,1.0,1.0,True,correct
+hybrid,5726ce11f1498d1400e8ebc4,The National Art Library at the V&A is known by what other name?,Word and Image Department,Word and Image Department,1.0,1.0,1.0,True,correct
+hybrid,5733dd4f4776f419006613ac,How did William Shirley feel about French advancement?,British colonists would not be safe as long as the French were present|British colonists would not be safe|forceful,stating that British colonists would not be safe as long as the French were present,0.0,0.923,1.0,True,correct
+hybrid,57296de03f37b3190047839b,What are more common in other plastids than chloroplasts?,Stromules,Stromules,1.0,1.0,1.0,True,correct
+hybrid,57337ea24776f41900660bd1,What was there a significant minority of in Warsaw?,Jewish,Jewish,1.0,1.0,1.0,True,correct
+hybrid,572953013f37b31900478250,What is the process of turning CO2 into organic molecules called?,the Calvin cycle|Calvin cycle,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,56e1127bcd28a01900c67549,Where was Tesla's property sent?,Belgrade,Manhattan Storage and Warehouse Company,0.0,0.0,1.0,True,reader_error
+hybrid,56be53b8acb8001400a50314,Who was the NFL Commissioner in early 2012?,Roger Goodell|Goodell,Roger Goodell,1.0,1.0,1.0,True,correct
+hybrid,57106185b654c5140001f8de,What name was given to the plot to usurp power from the French House of Guise?,Amboise plot|Amboise|the Amboise plot,Amboise plot,1.0,1.0,1.0,True,correct
+hybrid,5728ebcb3acd2414000e01dd,What third type of plea uses creative words?,creative plea|no contest,a plea of not guilty,0.0,0.333,1.0,True,reader_error
+hybrid,573028fa04bcaa1900d7728a,When did the Democratic Republic of Afghanistan collapse?,1992,1992,1.0,1.0,1.0,True,correct
+hybrid,573027d6a23a5019007fcea1,What did the NIF try to unify Islamist opposition against?,American attack on Iraq|the American attack on Iraq,the American attack on Iraq,1.0,1.0,1.0,True,correct
+hybrid,571a484210f8ca1400304fc0,How many atoms combine to form dioxygen?,two atoms|two,two,1.0,1.0,1.0,True,correct
+hybrid,57261f9f271a42140099d4ab,Scholars stated that there was already an existing settlement between 2 parties prior to which date?,1973,1973,1.0,1.0,1.0,True,correct
+hybrid,5729f06f1d04691400779675,Missing self desribes cells that only have small amounts of what cell-surface marker?,MHC I (major histocompatibility complex)|MHC I,MHC I,1.0,1.0,1.0,True,correct
+hybrid,572ffabf04bcaa1900d76fa3,"What, rather than Islamism, requires explanation?",non-political Islam|quietist/non-political Islam,quietist/non-political Islam,1.0,1.0,1.0,True,correct
+hybrid,5705fc3a52bb89140068976d,How frequent is snow in the Southwest of the state?,very rare,very rare,1.0,1.0,1.0,True,correct
+hybrid,5726c5a9f1498d1400e8eac7,What could justify restrictions on freedom of establishment?,"creditor protection, labour rights to participate in work, or the public interest in collecting taxes|Denmark's minimum capital law",imperative requirements in the general interest,0.0,0.211,1.0,True,reader_error
+hybrid,570d28bdb3d812140066d4a3,What political party is strongest in Melbourne's working class suburbs?,Australian Labor Party|Labor,Labor,1.0,1.0,1.0,True,correct
+hybrid,57296e43af94a219006aa3e6,Where is the chloroplast peripheral reticulum less commonly found?,"in some C3 angiosperms, and even some gymnosperms|C3 angiosperms|C3 angiosperms, and even some gymnosperms","C3 angiosperms, and even some gymnosperms",1.0,1.0,1.0,True,correct
+hybrid,57296a65af94a219006aa3c4,What makes DNA vulnerable to deamination?,when it is single stranded|replication forks form,single stranded,0.0,0.571,1.0,True,correct
+hybrid,5727aa413acd2414000de921,What individual is the school named after?,John Harvard,unanswerable,0.0,0.0,0.0,False,abstained
+hybrid,56d6f3500d65d21400198290,How many interceptions are the Panthers defense credited with in 2015?,24,24,1.0,1.0,1.0,True,correct
+hybrid,5726bf325951b619008f7cfd,Approximately how many works of art are included in the Far Eastern collections?,"more than 70,000|70,000","70,000",1.0,1.0,1.0,True,correct
+hybrid,57376828c3c5551400e51eba,What physical quantities do not have direction?,denoted scalar quantities|scalar quantities,Forces,0.0,0.0,1.0,True,reader_error
+hybrid,56e126dae3433e1400422c7e,How many types of science fiction have been impacted by Tesla?,several,several,1.0,1.0,1.0,True,correct
+hybrid,572885c44b864d1900164a7a,Where was the Central Secretariat based?,Khanbaliq,Beijing,0.0,0.0,1.0,True,reader_error
+hybrid,57284e9fff5b5019007da153,The university's center in Beijing is located next to what school's campus?,Renmin University,Renmin University,1.0,1.0,1.0,True,correct
+hybrid,571c879bdd7acb1400e4c0ef,What type of combustion does the slow reaction of triplet oxygen prevent?,spontaneous|spontaneous combustion,spontaneous combustion,1.0,1.0,1.0,True,correct
+hybrid,5733834ed058e614000b5c29,How many companies were listed on the WSE on August 2009?,374,374,1.0,1.0,1.0,True,correct
+hybrid,57275573708984140094dc47,"Since January 2012, all ABC programming has been presented in what format?",HD,HD,1.0,1.0,1.0,True,correct
+hybrid,573166ede6313a140071cef4,What river runs through Warsaw?,Vistula River|Vistula,Vistula River,1.0,1.0,1.0,False,correct
+hybrid,57299021af94a219006aa50f,Which theorem states that every large even integer can be written as a prime summed with a semiprime?,Chen's theorem|Chen's,Chen's theorem,1.0,1.0,1.0,True,correct
+hybrid,57283db6ff5b5019007d9fc0,In what year will the Barack Obama Presidential Center be finished?,2020,2020,1.0,1.0,1.0,True,correct
+hybrid,5729e2b76aef0514001550d0,How did the education during the high school education movement differ from the subsequent high school education?,designed to equip students with necessary skill sets to be able to perform at work,decrease in wages caused a period of compression and decreased inequality between skilled and unskilled workers,0.0,0.0,1.0,True,reader_error
+hybrid,57274e6a5951b619008f87f4,"On December 22nd 2009, ABC reached an agreement with Apple to make ABC shows available on what service?",iTunes,iTunes,1.0,1.0,1.0,True,correct
+hybrid,57337ddc4776f41900660bbc,What animals does the Vistula river's ecosystem include?,"otter, beaver and hundreds of bird species|otter, beaver and hundreds of bird species.","otter, beaver and hundreds of bird species",1.0,1.0,1.0,True,correct
+hybrid,57284456ff5b5019007da060,What was the name given to the undergraduate college's liberal-arts curriculum?,the Common Core|Common Core,Common Core,1.0,1.0,1.0,True,correct
+hybrid,572a06866aef0514001551c2,How many developed countries did British researchers use to gather statistics from?,23,23,1.0,1.0,1.0,True,correct
+hybrid,5705f09e75f01819005e77a4,"Other than land laws, what else were the Californios dissatisfied with?",inequitable taxes,taxes,0.0,0.667,1.0,True,correct
+hybrid,572976183f37b31900478431,What is an alternate way to make starch?,glucose monomers in the chloroplast can be linked together|glucose monomers|glucose monomers in the chloroplast,glucose monomers in the chloroplast,1.0,1.0,1.0,True,correct
+hybrid,56f82b25a6d7ea1400e17458,What did Luther explain about acquiring God's grace?,"cannot be earned|All humans are sinners by nature, he explained, and God's grace (which cannot be earned) alone can make them just.","salvation or redemption is a gift of God's grace, attainable only through faith in Jesus as the Messiah",0.0,0.111,1.0,True,reader_error
+hybrid,56e10b6ee3433e1400422b25,"For what invention was U.S. Patent 1,655,114 granted?",VTOL aircraft|a biplane capable of taking off vertically,a biplane,0.0,0.286,1.0,True,reader_error
+hybrid,571cd88ddd7acb1400e4c18d,What event would necessitate airline passengers to need a supplemental supply of oxygen? ,cabin depressurization|depressurization,cabin depressurization,1.0,1.0,1.0,True,correct
+hybrid,56e75e4500c9c71400d7702e,"What country has a problem with classroom discipline, even though scores on tests are high?",Japan,Japan,1.0,1.0,1.0,True,correct
+hybrid,5729f0db6aef051400155129,How many reptiles have been discovered in the Amazon region?,378,378,1.0,1.0,1.0,True,correct
+hybrid,57284142ff5b5019007da00a,Who donated property to the University of Chicago?,Marshall Field,John D. Rockefeller,0.0,0.0,1.0,True,reader_error
+hybrid,571098f8a58dae1900cd6ab3,What style of lace is erroneously believed by some to have Huguenot influence?,'Bucks Point'|Bucks Point,Mechlin lace,0.0,0.0,1.0,True,reader_error
+hybrid,5726e313f1498d1400e8eeb6,What are some advantages of hospital pharmacies?,"Hospital pharmacies usually stock a larger range of medications, including more specialized medications|more specialized medications|stock a larger range of medications, including more specialized medications","a larger range of medications, including more specialized medications, than would be feasible in the community setting",0.0,0.667,1.0,True,correct
+hybrid,572a058aaf94a219006aa752,What is the active form of vitamin D known as?,calcitriol|steroid hormone calcitriol,calcitriol,1.0,1.0,1.0,True,correct
+hybrid,57268731f1498d1400e8e2e6,What famous musician starred in Stormy Monday?,Sting,Wadysaw Szpilman and Frédéric Chopin,0.0,0.0,0.833,True,hallucination
+hybrid,5705eccb52bb8914006896b9,Other than the desert city why do many locals and tourists frequent southern California?,beaches|for its popular beaches,popular beaches,0.0,0.667,1.0,True,correct
+hybrid,5729f5a03f37b31900478609,What kind of human T cells respond to common molecules produced by microbes?,Vγ9/Vδ2 T cells|Vγ9/Vδ2,V9/V2,0.0,0.0,0.0,True,hallucination
+hybrid,57286ab72ca10214002da322,What prohibition agent was also an alumni at the university?,Eliot Ness,Eliot Ness,1.0,1.0,1.0,True,correct
+hybrid,57274046dd62a815002e9a16,What do those in the field do to ensure a positive outcome?,make detailed plans and maintain careful oversight|make detailed plans and maintain careful oversight during the project,make detailed plans and maintain careful oversight during the project,1.0,1.0,1.0,True,correct
+hybrid,57265ceddd62a815002e82b8,By which year did full sized American cars shrink to be smaller?,1979,1979,1.0,1.0,1.0,True,correct
+hybrid,57273f27dd62a815002e9a0b,There are other categories for what?,"construction service firms (e.g., engineering, architecture) and construction managers|service firms","construction service firms (e.g., engineering, architecture) and construction managers (firms engaged in managing construction projects without assuming direct financial responsibility for completion",0.0,0.581,1.0,True,correct
+hybrid,56e20a3ae3433e140042324e,"How many combinatory and graph theoretical problems, formerly believed to be plagued by intractability, did Karp's paper address?",21,21,1.0,1.0,1.0,True,correct
+hybrid,5729e500af94a219006aa6b7,"After the Oligocene period, under what period did the amazon rainforest begin to expand?",Middle Miocene,Middle Miocene,1.0,1.0,1.0,True,correct
+hybrid,5733a45d4776f41900660f26,When is the oldest armed seal of Warsaw from?,1390,1390,1.0,1.0,1.0,True,correct
+hybrid,5730b6592461fd1900a9cfd1,In which continent besides Asia were major gains made by the British Empire in the late 19th century?,Middle East|the Middle East|Africa|Middle East.,Africa,1.0,1.0,1.0,True,correct
+hybrid,57308f6b8ab72b1400f9c581,Early Western texts referencing the East describe the people as being what?,irrational and backward|them|as irrational and backward,irrational and backward,1.0,1.0,1.0,True,correct
+hybrid,56beb7953aeaaa14008c92ac,How many points did the Broncos score in the last three minutes of the game versus Pittsburgh?,11,11,1.0,1.0,1.0,True,correct
+hybrid,57283d173acd2414000df793,What basin was formed when the Andes Mountains rose?,the Solimões Basin|Solimões Basin,Solimes Basin,0.0,0.5,0.5,True,correct
+hybrid,56e777e500c9c71400d77177,What language is used to educate in Wales?,Welsh,Welsh,1.0,1.0,1.0,True,correct
+hybrid,57275cb3f1498d1400e8f6dc,What cable provider did ABC reach an agreement with in 1993 to carry it's owned-and-operated stations in ABC O&O markets?,Time Warner Cable,Time Warner Cable,1.0,1.0,1.0,True,correct
+hybrid,5725d61038643c19005acdd5,"In what year were the Distinguished Service Medals awarded to Grissom, White, and Chaffee?",1969,1969,1.0,1.0,1.0,True,correct
+hybrid,5730cb0fb7151e1900c0154c,Clergy are members of what group rather than of any local congregation?,their Annual Conference|Annual Conference,Annual Conference,1.0,1.0,1.0,True,correct
+hybrid,56bec0353aeaaa14008c934e,"The ""50"" given to the Super Bowl winner is plated with how many karats of gold?",18,18,1.0,1.0,1.0,True,correct
+hybrid,56de0ed14396321400ee257b,What kind of bureaucracy did the Normans institute?,meritocratic,meritocratic,1.0,1.0,1.0,True,correct
+hybrid,5726f4a0708984140094d6ea,How many paintings did John Sheeshanks give to the museum?,233,233,1.0,1.0,1.0,True,correct
+hybrid,572847dd4b864d19001648bd,What well-known archeologist believed the Amazon didn't have many inhabitants?,Betty Meggers,Betty Meggers,1.0,1.0,1.0,True,correct
+hybrid,56d9b5ffdc89441400fdb721,"According to the text, how much money did the Host Committee raise?",over $40 million|$40 million,over $40 million,1.0,1.0,1.0,True,correct
+hybrid,57303048947a6a140053d258,What was the U.S. Information Agency charged with doing during the Cold War?,undermining the communist ideology,undermining the communist ideology,1.0,1.0,1.0,True,correct
+hybrid,56f81537aef2371900625db7,When did Pope Leo X  excommunicate Luther? ,3 January 1521,3 January 1521,1.0,1.0,1.0,True,correct
+hybrid,56f8c0cd9b226e1400dd0f37,Who found that Protestants voted for Nazis more than Catholics?,Richard (Dick) Geary|Geary,Professor Richard (Dick) Geary,0.0,0.857,1.0,True,correct
+hybrid,572666d9dd62a815002e83b7,What was the name of the King of the Scots?,William the Lion,William the Lion,1.0,1.0,1.0,True,correct
+hybrid,5729d51d3f37b31900478593,"In a market economy, what is inequality a reflection of?",productivity gap between highly-paid professions and lower-paid professions|productivity gap,productivity gap between highly-paid professions and lower-paid professions,1.0,1.0,1.0,True,correct
+hybrid,57296e43af94a219006aa3e5,Where is the chloroplast peripheral reticulum usually found?,"in the chloroplasts of C4 plants|in the chloroplasts of C4 plants,|chloroplasts of C4 plants",in the chloroplasts of C4 plants,1.0,1.0,1.0,True,correct
+hybrid,5725bad5271a42140099d0bd,When did Syria and Egypt launch a surprise attack on Israel?,"On October 6, 1973|October 6, 1973","October 6, 1973",1.0,1.0,1.0,True,correct
+hybrid,572648e8dd62a815002e8076,What are the hairs on ctenophores called?,cilia,cilia,1.0,1.0,1.0,True,correct
+hybrid,572f58d9a23a5019007fc57f,What does Obersee mean?,"upper lake|(""upper lake""",upper lake,1.0,1.0,1.0,True,correct
+hybrid,56df9e2838dc4217001520f6,In what year was Nikola Tesla born? ,1856,1856,1.0,1.0,1.0,False,correct
+hybrid,5725f39638643c19005acefa,Which company was tasked with trying to restore the original tapes?,Lowry Digital|CBS,Lowry Digital,1.0,1.0,1.0,True,correct
+hybrid,56d9c92bdc89441400fdb80e,Who did Newton get a pass to in the Panther starting plays of Super Bowl 50?,Ted Ginn Jr.|Ted Ginn Jr,Jerricho Cotchery,0.0,0.0,1.0,False,retrieval_failure
+hybrid,5725ceb989a1e219009abf0e,For about how long would the extended LM allow a surface stay on the moon?,3 days|3 days.|over 3 days,3 days,1.0,1.0,1.0,True,correct
+hybrid,57273a465951b619008f86ff,What is the process of constructing a building or infrastructure?,Construction,Construction,1.0,1.0,1.0,True,correct
+hybrid,57287fec4b864d1900164a3d,Which religion did Kublai prefer?,"Buddhism, especially the Tibetan variants|Buddhism",Buddhism,1.0,1.0,1.0,True,correct
+hybrid,572813b52ca10214002d9d6c,Who was the first person to play the Master?,Roger Delgado,Roger Delgado,1.0,1.0,1.0,True,correct
+hybrid,5728303e4b864d19001646ad,What type of lenses were needed to see the 3D effects in Dimension in Time?,glasses with one darkened lens|one darkened lens,unanswerable,0.0,0.0,0.0,True,abstained
+hybrid,5728349dff5b5019007d9f02,How many species of trees can be found in the Amazon rainforest?,"16,000","16,000",1.0,1.0,1.0,True,correct
+hybrid,5730aa52069b531400832220,Where did France win a war in the 1950's,Algeria,Algeria,1.0,1.0,1.0,True,correct
+hybrid,5728827b2ca10214002da42e,When did the Il-khanate experiment with paper money?,1294,1294,1.0,1.0,1.0,True,correct
+hybrid,5727448b5951b619008f87a2,When did Sunday Night Football premiere on NBC?,2006,unanswerable,0.0,0.0,0.0,True,abstained
+hybrid,5727cff1ff5b5019007d95c5,How great were the losses suffered in the the financial crisis of 2008-09 to Harvard endowment?,30% loss|$12 billion,30% loss,1.0,1.0,1.0,True,correct
+hybrid,56e1239acd28a01900c67642,When did he talk about his thoughts on gender?,1926,1926,1.0,1.0,1.0,True,correct
+hybrid,5727213c708984140094da35,After the Peterloo massacre what poet wrote The Massacre of Anarchy?,Percy Shelley,Percy Shelley,1.0,1.0,1.0,True,correct
+hybrid,572975511d046914007794a8,In what process are electrons recycled?,cyclic photophosphorylation,cyclic photophosphorylation,1.0,1.0,1.0,True,correct
+hybrid,56d6f1190d65d21400198272,What seed was the Carolina Panthers?,number one|one,one,1.0,1.0,1.0,True,correct
+hybrid,56de3f784396321400ee26fa,What ruined Richard's plans to reach Acre?,a storm,a storm,1.0,1.0,1.0,True,correct
+hybrid,57283d173acd2414000df790,Where did water to the east of the Amazon drainage basin flow towards?,the Atlantic|Atlantic,Atlantic,1.0,1.0,1.0,True,correct
+hybrid,56e0d402231d4119001ac3fd,Where did Tesla work in Budapest?,a telegraph company|the Budapest Telephone Exchange|Budapest Telephone Exchange,Budapest Telephone Exchange,1.0,1.0,1.0,True,correct
+hybrid,57291a7b1d04691400779042,How did this effect the producer prices?,", helped to increase local producer prices by 20–25%|increase local producer prices by 20–25%|increase","Because oil was priced in dollars, oil producers' real income decreased. In September 1971, OPEC issued a joint communiqué stating that, from then",0.0,0.0,1.0,False,retrieval_failure
+hybrid,5726642f5951b619008f7158,How many miles from the north Sea is Newcastle?,8.5 mi,8.5 mi,1.0,1.0,1.0,True,correct
+hybrid,572957361d046914007792cf,What are chloroplasts descended from?,Cyanobacteria,endosymbiotic cyanobacteria,0.0,0.667,1.0,False,correct
+hybrid,572f7b33947a6a140053c9a2,"If two thirds of the Rhine flows through the Maas, where doe the other one third flow through?",Pannerdens Kanaal|the Pannerdens Kanaal,through the Waal,0.0,0.0,1.0,True,reader_error
+hybrid,572fd73e947a6a140053cd34,What does the First Minister deliver at the beginning of each parliamentary year?,legislative programme for the forthcoming year|a statement|a statement to the chamber setting out the Government's legislative programme for the forthcoming year,a statement to the chamber setting out the Government's legislative programme for the forthcoming year,1.0,1.0,1.0,True,correct
+hybrid,5725e36f89a1e219009ac03c,What day did the Apollo 11 crew return to Earth?,July 24|July 24.,April 1970,0.0,0.0,1.0,False,retrieval_failure
+hybrid,57299a6f6aef051400155018,What does it mean for a knot to be considered indecomposable?,it cannot be written as the knot sum of two nontrivial knots|cannot be written as the knot sum of two nontrivial knots,it cannot be written as the knot sum of two nontrivial knots,1.0,1.0,1.0,True,correct
+hybrid,56e08a1f7aa994140058e5da,How old was tesla when he became a US citizen?,35,35,1.0,1.0,1.0,True,correct
+hybrid,572fd6aa04bcaa1900d76da0,"What month, every four years, are the ordinary general elections held on?",May,May,1.0,1.0,1.0,True,correct
+hybrid,572a12381d0469140077972f,When was a study conducted of Swedish counties?,between 1960 and 2000,1960 and 2000,0.0,0.857,1.0,True,correct
+hybrid,5725c337271a42140099d164,What are the little tentacles that cydippids have called?,tentilla,tentilla,1.0,1.0,1.0,True,correct
+hybrid,5725d34089a1e219009abf51,What did Distributed Adaptive Message Block Switching do,"provide a fault-tolerant, efficient routing method for telecommunication messages|fault-tolerant, efficient routing method","provide a fault-tolerant, efficient routing method for telecommunication messages",1.0,1.0,1.0,True,correct
+hybrid,57109180a58dae1900cd6a44,The French church in Portarlington was built when?,1696,1696,1.0,1.0,1.0,True,correct
+hybrid,572fd264b2c2fd14005684a9,Who does the Presiding Officer submit the final bill to?,the Monarch|Monarch,the Monarch,1.0,1.0,1.0,True,correct
+hybrid,57268294708984140094c87a,Which cultures are represented in the V&A's collections?,"Europe, North America, Asia and North Africa","Europe, North America, Asia and North Africa",1.0,1.0,1.0,True,correct
+hybrid,572879574b864d1900164a16,"What religion did the Yuan discourage, to support Buddhism?",Taoism,Taoism,1.0,1.0,1.0,True,correct
+hybrid,57379ed81c456719005744d8,What is the final effect of adding more and more idea strings to a load?,conservation of mechanical energy|the tension force on a load can be multiplied|tension force on a load can be multiplied,conservation of mechanical energy,1.0,1.0,1.0,True,correct
+hybrid,56bebde53aeaaa14008c9338,In what city is SAP Center located?,San Jose|San Jose.,San Jose,1.0,1.0,1.0,True,correct
+hybrid,57296f85af94a219006aa406,What do pyrenoids store?,starch,starch,1.0,1.0,1.0,True,correct
+hybrid,56e100b6cd28a01900c67406,When did Astor provide the money?,1899|In 1899,1899,1.0,1.0,1.0,True,correct
+hybrid,5727478cf1498d1400e8f59b,What is another term used for year 13?,upper sixth,upper sixth,1.0,1.0,1.0,True,correct
+hybrid,56e76b8337bdd419002c3f82,Which study showed double the rate of anxiety?,2012|2012 study,A 2012 study,1.0,1.0,1.0,True,correct
+hybrid,571c91c8dd7acb1400e4c10e,For what purpose is oxygen used by animal life?,cellular respiration|in cellular respiration,cellular respiration,1.0,1.0,1.0,True,correct
+hybrid,57265bdfdd62a815002e82a0,By which year did the American cars mpg start to improve?,1985,1985,1.0,1.0,1.0,True,correct
+hybrid,57290d811d04691400778fd2,"Who called themselves the ""People's President""?",Odinga,Raila Odinga,0.0,0.667,1.0,True,correct
+hybrid,56d9c660dc89441400fdb7e7,Which retired ref disagreed with the outcome of the challenge of a incomplete pass?,Mike Carey|Carey,Mike Carey,1.0,1.0,1.0,True,correct
+hybrid,56f8ac579e9bad19000a02bd,What did this affair cause to Luther's reputation?,lasting damage|caused lasting damage,lasting damage,1.0,1.0,1.0,True,correct
+hybrid,5733f8dc4776f419006615f9,Who won the battle of Lake George?,"inconclusively, with both sides withdrawing from the field|The battle ended inconclusively|ended inconclusively|both sides withdrawing from the field",Fort Edward,0.0,0.0,1.0,True,reader_error
+hybrid,57273799f1498d1400e8f4c1,When did Paul Rand's iconic ABC logo first debut?,1963–64 season|1962,1963–64 season,1.0,1.0,1.0,True,correct
+hybrid,5727504b5951b619008f881d,When did the FCC begin imposing fin-syn rules?,1970,1970,1.0,1.0,1.0,True,correct
+hybrid,57273a465951b619008f8703,Construction takes place on location for who?,a known client|client|known client,a known client,1.0,1.0,1.0,True,correct
+hybrid,5726dd71f1498d1400e8eddc,The largest objects in the V&A ceramics and glass collection were produced in which countries?,Germany and Switzerland,Germany and Switzerland,1.0,1.0,1.0,True,correct
+hybrid,56d71d150d65d2140019836f,How many will the host committee dedicate to local charities?,25 percent|25 percent of all money|25,25 percent,1.0,1.0,1.0,True,correct
+hybrid,56de40da4396321400ee270a,Who led Richard's troops when Cyprus was conquered?,Guy de Lusignan,Guy de Lusignan,1.0,1.0,1.0,True,correct
